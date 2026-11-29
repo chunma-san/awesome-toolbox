@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-11-27",
-  "total": 696,
-  "readmes": 685,
+  "snapshot": "2026-11-29",
+  "total": 697,
+  "readmes": 686,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -15606,6 +15606,31 @@
       "readmeUrl": "https://github.com/theNetworkChuck/gitea-guide#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: self-hosted.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 697,
+      "name": "aboveproof/BadgeFarmer",
+      "url": "https://github.com/aboveproof/BadgeFarmer",
+      "category": "Discord & TeamSpeak",
+      "summary": "Equicord userplugin that automates progression for Discord profile badges, including Game Time, Game Variety, and Streaming.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "language": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-11-29T06:04:09Z",
+      "stars": 42,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/aboveproof/BadgeFarmer#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: discord.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
