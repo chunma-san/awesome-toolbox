@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-11-29",
-  "total": 697,
-  "readmes": 686,
+  "total": 698,
+  "readmes": 687,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -15631,6 +15631,29 @@
       "readmeUrl": "https://github.com/aboveproof/BadgeFarmer#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: discord.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 698,
+      "name": "henrypp/memreduct",
+      "url": "https://github.com/henrypp/memreduct",
+      "category": "Other software & utilities",
+      "summary": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows"
+      ],
+      "language": "C",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-11-21T22:30:22Z",
+      "stars": 11399,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/henrypp/memreduct#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
