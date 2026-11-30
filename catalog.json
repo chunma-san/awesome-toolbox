@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-11-29",
-  "total": 698,
-  "readmes": 687,
+  "snapshot": "2026-11-30",
+  "total": 699,
+  "readmes": 688,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -15652,6 +15652,30 @@
       "license": "GPL-3.0",
       "readmeStatus": "retrieved",
       "readmeUrl": "https://github.com/henrypp/memreduct#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 699,
+      "name": "ChrisTitusTech/lg-debloat",
+      "url": "https://github.com/ChrisTitusTech/lg-debloat",
+      "category": "Other software & utilities",
+      "summary": "Debloat LG WebOS 2+ TVs",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-11-29T19:34:01Z",
+      "stars": 270,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/ChrisTitusTech/lg-debloat#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."

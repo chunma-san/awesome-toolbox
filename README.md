@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 698 projects organized into 71 categories.
+- 699 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-11-29. 687 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-11-30. 688 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (2)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (115)
+- [Other software & utilities](#other-software--utilities) (116)
 
 ## Anime, streaming & tracking
 
@@ -944,6 +944,7 @@ In the initial collection, the only project without an available README was [Sle
 - [sunbird-tools/sunbird](https://github.com/sunbird-tools/sunbird) — sunbird aka phoenix-unlocker. Unlock phoenix on android/ios/windows discord along with plugins
 - [zortos293/XSEmu](https://github.com/zortos293/XSEmu) — Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.
 - [henrypp/memreduct](https://github.com/henrypp/memreduct) — Lightweight real-time memory management application to monitor and clean system memory on your computer.
+- [ChrisTitusTech/lg-debloat](https://github.com/ChrisTitusTech/lg-debloat) — Debloat LG WebOS 2+ TVs
 
 <!-- CATALOG:END -->
 
