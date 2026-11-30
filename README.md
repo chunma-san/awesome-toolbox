@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 699 projects organized into 71 categories.
+- 700 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-11-30. 688 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-11-30. 689 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -52,7 +52,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Desktop, hardware & customization](#desktop-hardware--customization) (24)
 - [Android apps & launchers](#android-apps--launchers) (39)
 - [Android root, patches & stores](#android-root-patches--stores) (29)
-- [Browsers & web extensions](#browsers--web-extensions) (24)
+- [Browsers & web extensions](#browsers--web-extensions) (25)
 - [Privacy, DNS & security](#privacy-dns--security) (30)
 - [Messaging & file sharing](#messaging--file-sharing) (10)
 - [Networking, virtualization & remote access](#networking-virtualization--remote-access) (13)
@@ -510,6 +510,7 @@ In the initial collection, the only project without an available README was [Sle
 - [PreMiD/PreMiD](https://github.com/PreMiD/PreMiD) — 🧬 Source code of the PreMiD application.
 - [helloyanis/age-verification-bypass](https://github.com/helloyanis/age-verification-bypass) — Extension to bypass age verification on some websites
 - [lightpanda-io/browser](https://github.com/lightpanda-io/browser) — Lightpanda: the headless browser designed for AI and automation
+- [corbindavenport/just-the-browser](https://github.com/corbindavenport/just-the-browser) — Remove AI features, telemetry data reporting, sponsored content, product integrations, and other annoyances from web browsers.
 
 ## Privacy, DNS & security
 
