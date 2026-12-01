@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 701 projects organized into 71 categories.
+- 702 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-01. 690 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-01. 691 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -39,7 +39,7 @@ In the initial collection, the only project without an available README was [Sle
 ## Contents
 
 - [Anime, streaming & tracking](#anime-streaming--tracking) (18)
-- [Manga, novels & reading](#manga-novels--reading) (16)
+- [Manga, novels & reading](#manga-novels--reading) (17)
 - [Music, podcasts & media players](#music-podcasts--media-players) (32)
 - [Video downloads & media capture](#video-downloads--media-capture) (11)
 - [Discord & TeamSpeak](#discord--teamspeak) (44)
@@ -130,6 +130,7 @@ In the initial collection, the only project without an available README was [Sle
 - [mihonapp/mihon](https://github.com/mihonapp/mihon) — Free and open source manga reader for Android
 - [keiyoushi/extensions](https://github.com/keiyoushi/extensions) — Extension repository for Mihon and variants
 - [yuzono/tachiyomi-extensions](https://github.com/yuzono/tachiyomi-extensions) — Source code of extensions for Komikku / Mihon & forks.
+- [Aidoku/Aidoku](https://github.com/Aidoku/Aidoku) — Manga reading app for iOS, iPadOS, and macOS
 
 ## Music, podcasts & media players
 
