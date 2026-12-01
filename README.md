@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 703 projects organized into 71 categories.
+- 704 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-01. 692 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-01. 693 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (2)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (118)
+- [Other software & utilities](#other-software--utilities) (119)
 
 ## Anime, streaming & tracking
 
@@ -949,6 +949,7 @@ In the initial collection, the only project without an available README was [Sle
 - [ChrisTitusTech/lg-debloat](https://github.com/ChrisTitusTech/lg-debloat) — Debloat LG WebOS 2+ TVs
 - [LordOfMice/hidusbf](https://github.com/LordOfMice/hidusbf) — USB Mice Overclocking Software (for Windows)
 - [Henglie/Evihcra](https://github.com/Henglie/Evihcra) — A project related to other software & utilities; see its official documentation for details.
+- [bitcookies/winrar-keygen](https://github.com/bitcookies/winrar-keygen) — Principle of WinRAR key generation.
 
 <!-- CATALOG:END -->
 
