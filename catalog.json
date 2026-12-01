@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-11-30",
-  "total": 700,
-  "readmes": 689,
+  "snapshot": "2026-12-01",
+  "total": 701,
+  "readmes": 690,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -15703,6 +15703,29 @@
       "readmeUrl": "https://github.com/corbindavenport/just-the-browser#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: browser.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 701,
+      "name": "LordOfMice/hidusbf",
+      "url": "https://github.com/LordOfMice/hidusbf",
+      "category": "Other software & utilities",
+      "summary": "USB Mice Overclocking Software (for Windows)",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows"
+      ],
+      "language": "Batchfile",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-10-03T12:00:03Z",
+      "stars": 1412,
+      "license": "Not specified",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/LordOfMice/hidusbf#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
