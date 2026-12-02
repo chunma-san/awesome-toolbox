@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-02",
-  "total": 707,
-  "readmes": 696,
+  "total": 708,
+  "readmes": 697,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -15871,6 +15871,29 @@
       "readmeUrl": "https://github.com/LumineResearch/Lumine2#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 708,
+      "name": "lennmoe/shiori",
+      "url": "https://github.com/lennmoe/shiori",
+      "category": "Other software & utilities",
+      "summary": "Discord rich presence for visual novels, with a library, reading time tracker, VNDB covers and screenshots.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows"
+      ],
+      "language": "Rust",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-02T08:49:24Z",
+      "stars": 131,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/lennmoe/shiori#readme",
+      "notes": [
+        "Overlapping signals; stored in general utilities without inventing a specific classification.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
