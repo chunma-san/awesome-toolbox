@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 708 projects organized into 71 categories.
+- 709 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-02. 697 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-02. 698 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (2)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (123)
+- [Other software & utilities](#other-software--utilities) (124)
 
 ## Anime, streaming & tracking
 
@@ -954,6 +954,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Addiboii/A2Core](https://github.com/Addiboii/A2Core) — A project related to other software & utilities; see its official documentation for details.
 - [LumineResearch/Lumine2](https://github.com/LumineResearch/Lumine2) — A project related to other software & utilities; see its official documentation for details.
 - [lennmoe/shiori](https://github.com/lennmoe/shiori) — Discord rich presence for visual novels, with a library, reading time tracker, VNDB covers and screenshots.
+- [Med-amine0/aniyomi_plus](https://github.com/Med-amine0/aniyomi_plus) — An app for manga and anime
 
 <!-- CATALOG:END -->
 
