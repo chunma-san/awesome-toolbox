@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-01",
-  "total": 704,
-  "readmes": 693,
+  "snapshot": "2026-12-02",
+  "total": 705,
+  "readmes": 694,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -15798,6 +15798,29 @@
       "license": "MIT",
       "readmeStatus": "retrieved",
       "readmeUrl": "https://github.com/bitcookies/winrar-keygen#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 705,
+      "name": "srwi/EverythingToolbar",
+      "url": "https://github.com/srwi/EverythingToolbar",
+      "category": "Other software & utilities",
+      "summary": "Everything integration for the Windows taskbar.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows"
+      ],
+      "language": "C#",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-11-30T18:13:09Z",
+      "stars": 15164,
+      "license": "NOASSERTION",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/srwi/EverythingToolbar#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
