@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 706 projects organized into 71 categories.
+- 707 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-02. 695 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-02. 696 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (2)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (121)
+- [Other software & utilities](#other-software--utilities) (122)
 
 ## Anime, streaming & tracking
 
@@ -952,6 +952,7 @@ In the initial collection, the only project without an available README was [Sle
 - [bitcookies/winrar-keygen](https://github.com/bitcookies/winrar-keygen) — Principle of WinRAR key generation.
 - [srwi/EverythingToolbar](https://github.com/srwi/EverythingToolbar) — Everything integration for the Windows taskbar.
 - [Addiboii/A2Core](https://github.com/Addiboii/A2Core) — A project related to other software & utilities; see its official documentation for details.
+- [LumineResearch/Lumine2](https://github.com/LumineResearch/Lumine2) — A project related to other software & utilities; see its official documentation for details.
 
 <!-- CATALOG:END -->
 
