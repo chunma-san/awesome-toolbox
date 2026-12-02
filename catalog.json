@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-02",
-  "total": 705,
-  "readmes": 694,
+  "total": 706,
+  "readmes": 695,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -15821,6 +15821,30 @@
       "license": "NOASSERTION",
       "readmeStatus": "retrieved",
       "readmeUrl": "https://github.com/srwi/EverythingToolbar#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 706,
+      "name": "Addiboii/A2Core",
+      "url": "https://github.com/Addiboii/A2Core",
+      "category": "Other software & utilities",
+      "summary": "A project related to other software & utilities; see its official documentation for details.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-11-15T15:49:04Z",
+      "stars": 54,
+      "license": "AGPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/Addiboii/A2Core#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
