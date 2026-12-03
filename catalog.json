@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-03",
-  "total": 711,
-  "readmes": 700,
+  "total": 713,
+  "readmes": 702,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -15963,6 +15963,59 @@
       "readmeUrl": "https://github.com/ZeBryce/FreeCamera-for-WWM#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: where winds meet.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 712,
+      "name": "MatrixTM/MHDDoS",
+      "url": "https://github.com/MatrixTM/MHDDoS",
+      "category": "Other software & utilities",
+      "summary": "Best DDoS Attack Script Python3, (Cyber / DDos) Attack With 60 Methods",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Docker"
+      ],
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-01T10:05:21Z",
+      "stars": 17109,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/MatrixTM/MHDDoS#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 713,
+      "name": "CloakHQ/CloakBrowser",
+      "url": "https://github.com/CloakHQ/CloakBrowser",
+      "category": "Browsers & web extensions",
+      "summary": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Docker",
+        "Self-hosted"
+      ],
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-03T01:55:06Z",
+      "stars": 35360,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/CloakHQ/CloakBrowser#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: browser.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
