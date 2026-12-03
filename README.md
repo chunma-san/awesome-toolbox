@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 710 projects organized into 71 categories.
+- 711 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-03. 699 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-03. 700 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -46,7 +46,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Twitch & livestream tools](#twitch--livestream-tools) (10)
 - [Steam, game libraries & achievements](#steam-game-libraries--achievements) (25)
 - [PlayStation & emulation](#playstation--emulation) (42)
-- [AION 2 & Where Winds Meet](#aion-2--where-winds-meet) (9)
+- [AION 2 & Where Winds Meet](#aion-2--where-winds-meet) (10)
 - [Game mods & automation](#game-mods--automation) (28)
 - [Windows maintenance & installation](#windows-maintenance--installation) (24)
 - [Desktop, hardware & customization](#desktop-hardware--customization) (24)
@@ -325,6 +325,7 @@ In the initial collection, the only project without an available README was [Sle
 - [SnowiyQ/Where-Winds-Meet-Midi-Player](https://github.com/SnowiyQ/Where-Winds-Meet-Midi-Player) — Modern MIDI Player for Where Winds Meet, supports all keyboard layouts with tons of powerful features.
 - [Acedia0/WhereWindsMeet-Lua-Injector](https://github.com/Acedia0/WhereWindsMeet-Lua-Injector) — Proof-of-concept Lua script injector for Where Winds Meet using a dinput8 proxy DLL and Frida Gadget to hook the game’s internal lua_load / lua_pcall and open debug / GM features.
 - [chunma-san/discord-community](https://github.com/chunma-san/discord-community) — A configurable AION 2 Discord community bot with guild areas, events, roles and character profiles.
+- [ZeBryce/FreeCamera-for-WWM](https://github.com/ZeBryce/FreeCamera-for-WWM) — A project related to aion 2 & where winds meet; see its official documentation for details.
 
 ## Game mods & automation
 

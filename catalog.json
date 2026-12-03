@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-03",
-  "total": 710,
-  "readmes": 699,
+  "total": 711,
+  "readmes": 700,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -15942,6 +15942,27 @@
       "readmeUrl": "https://github.com/isaac-btw/AmericasLauncher#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 711,
+      "name": "ZeBryce/FreeCamera-for-WWM",
+      "url": "https://github.com/ZeBryce/FreeCamera-for-WWM",
+      "category": "AION 2 & Where Winds Meet",
+      "summary": "A project related to aion 2 & where winds meet; see its official documentation for details.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [],
+      "language": "Not specified",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-11-26T12:43:57Z",
+      "stars": 22,
+      "license": "NOASSERTION",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/ZeBryce/FreeCamera-for-WWM#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: where winds meet.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
