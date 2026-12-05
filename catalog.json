@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-03",
-  "total": 713,
-  "readmes": 702,
+  "snapshot": "2026-12-05",
+  "total": 714,
+  "readmes": 703,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16016,6 +16016,27 @@
       "readmeUrl": "https://github.com/CloakHQ/CloakBrowser#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: browser.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 714,
+      "name": "xop01/ai_goodpractice",
+      "url": "https://github.com/xop01/ai_goodpractice",
+      "category": "AI assistants & coding tools",
+      "summary": "full guide to help you integrate AI in your workflow, for both beginners and experienced users",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [],
+      "language": "Not specified",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-10-02T13:40:21Z",
+      "stars": 87,
+      "license": "Not specified",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/xop01/ai_goodpractice#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: ai coding.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }

@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 713 projects organized into 71 categories.
+- 714 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-03. 702 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-05. 703 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -78,7 +78,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Home automation & IoT](#home-automation--iot) (2)
 - [APIs, SDKs & integrations](#apis-sdks--integrations) (2)
 - [CLI, terminal & shell tools](#cli-terminal--shell-tools) (2)
-- [AI assistants & coding tools](#ai-assistants--coding-tools) (3)
+- [AI assistants & coding tools](#ai-assistants--coding-tools) (4)
 - [GitHub profiles & README tools](#github-profiles--readme-tools) (1)
 - [Git, CI & release automation](#git-ci--release-automation) (2)
 - [Translation, subtitles & accessibility](#translation-subtitles--accessibility) (1)
@@ -780,6 +780,7 @@ In the initial collection, the only project without an available README was [Sle
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) — The open source coding agent.
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) — Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk) — CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
+- [xop01/ai_goodpractice](https://github.com/xop01/ai_goodpractice) — full guide to help you integrate AI in your workflow, for both beginners and experienced users
 
 ## GitHub profiles & README tools
 
