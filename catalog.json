@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-05",
-  "total": 714,
-  "readmes": 703,
+  "total": 715,
+  "readmes": 704,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16037,6 +16037,32 @@
       "readmeUrl": "https://github.com/xop01/ai_goodpractice#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: ai coding.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 715,
+      "name": "schlagmichdoch/PairDrop",
+      "url": "https://github.com/schlagmichdoch/PairDrop",
+      "category": "Messaging & file sharing",
+      "summary": "PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "Android",
+        "Docker"
+      ],
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-03T19:11:18Z",
+      "stars": 11979,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/schlagmichdoch/PairDrop#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: file sharing.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }

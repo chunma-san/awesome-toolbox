@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 714 projects organized into 71 categories.
+- 715 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-05. 703 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-05. 704 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -54,7 +54,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Android root, patches & stores](#android-root-patches--stores) (29)
 - [Browsers & web extensions](#browsers--web-extensions) (26)
 - [Privacy, DNS & security](#privacy-dns--security) (30)
-- [Messaging & file sharing](#messaging--file-sharing) (10)
+- [Messaging & file sharing](#messaging--file-sharing) (11)
 - [Networking, virtualization & remote access](#networking-virtualization--remote-access) (13)
 - [Self-hosting, feeds & infrastructure](#self-hosting-feeds--infrastructure) (22)
 - [Development, AI & security research](#development-ai--security-research) (21)
@@ -560,6 +560,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Nekogram/Nekogram](https://github.com/Nekogram/Nekogram) — Open-source third-party Telegram client with not many but useful modifications.
 - [timvisee/send-instances](https://github.com/timvisee/send-instances) — 🌍 A list of public Send instances. Mirror.
 - [timvisee/send](https://github.com/timvisee/send) — :mailbox_with_mail: Simple, private file sharing. Mirror of https://gitlab.com/timvisee/send
+- [schlagmichdoch/PairDrop](https://github.com/schlagmichdoch/PairDrop) — PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.
 
 ## Networking, virtualization & remote access
 
