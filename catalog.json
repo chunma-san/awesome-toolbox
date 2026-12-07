@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-05",
-  "total": 715,
-  "readmes": 704,
+  "snapshot": "2026-12-07",
+  "total": 716,
+  "readmes": 705,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16063,6 +16063,27 @@
       "readmeUrl": "https://github.com/schlagmichdoch/PairDrop#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: file sharing.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 716,
+      "name": "jobobby04/TachiyomiSYPreview",
+      "url": "https://github.com/jobobby04/TachiyomiSYPreview",
+      "category": "Other software & utilities",
+      "summary": "A download host for TachiyomiSY Preview builds",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [],
+      "language": "Not specified",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-11-13T21:54:05Z",
+      "stars": 493,
+      "license": "Not specified",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/jobobby04/TachiyomiSYPreview#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }

@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 715 projects organized into 71 categories.
+- 716 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-05. 704 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-07. 705 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (2)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (126)
+- [Other software & utilities](#other-software--utilities) (127)
 
 ## Anime, streaming & tracking
 
@@ -961,6 +961,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Med-amine0/aniyomi_plus](https://github.com/Med-amine0/aniyomi_plus) — An app for manga and anime
 - [isaac-btw/AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher) — A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.
 - [MatrixTM/MHDDoS](https://github.com/MatrixTM/MHDDoS) — Best DDoS Attack Script Python3, (Cyber / DDos) Attack With 60 Methods
+- [jobobby04/TachiyomiSYPreview](https://github.com/jobobby04/TachiyomiSYPreview) — A download host for TachiyomiSY Preview builds
 
 <!-- CATALOG:END -->
 
