@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-07",
-  "total": 716,
-  "readmes": 705,
+  "snapshot": "2026-12-08",
+  "total": 718,
+  "readmes": 707,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16084,6 +16084,60 @@
       "readmeUrl": "https://github.com/jobobby04/TachiyomiSYPreview#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 717,
+      "name": "owncast/owncast",
+      "url": "https://github.com/owncast/owncast",
+      "category": "Other software & utilities",
+      "summary": "Take control over your live stream video by running it yourself. Streaming + chat out of the box.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "Docker",
+        "Self-hosted"
+      ],
+      "language": "Go",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-07T23:01:52Z",
+      "stars": 11741,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/owncast/owncast#readme",
+      "notes": [
+        "Overlapping signals; stored in general utilities without inventing a specific classification.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 718,
+      "name": "rleeon/hoard",
+      "url": "https://github.com/rleeon/hoard",
+      "category": "Cloud storage & synchronization",
+      "summary": "Free Automatic, versioned game save backup and sync for Windows, Linux, macOS, SteamOS, Brazzite.... Auto-detects 22,000+ games and any emulator. Use Hoard One Cloud, or self-host with no Hoard One account and no telemetry, just your server. Open source (AGPL-3.0).",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Android",
+        "Docker",
+        "Self-hosted"
+      ],
+      "language": "Rust",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-07T23:27:05Z",
+      "stars": 237,
+      "license": "AGPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/rleeon/hoard#readme",
+      "notes": [
+        "Categorized from the more specific metadata phrase: cloud storage.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }

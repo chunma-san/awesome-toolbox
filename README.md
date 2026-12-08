@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 716 projects organized into 71 categories.
+- 718 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-07. 705 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-08. 707 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -69,7 +69,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Windows compatibility & Wine](#windows-compatibility--wine) (1)
 - [Android app patching & modding](#android-app-patching--modding) (7)
 - [Camera, gallery & photo management](#camera-gallery--photo-management) (1)
-- [Cloud storage & synchronization](#cloud-storage--synchronization) (1)
+- [Cloud storage & synchronization](#cloud-storage--synchronization) (2)
 - [RSS, news & bookmarking](#rss-news--bookmarking) (1)
 - [Email & mail servers](#email--mail-servers) (1)
 - [VPN, proxies & tunnels](#vpn-proxies--tunnels) (1)
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (2)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (127)
+- [Other software & utilities](#other-software--utilities) (128)
 
 ## Anime, streaming & tracking
 
@@ -739,6 +739,7 @@ In the initial collection, the only project without an available README was [Sle
 ## Cloud storage & synchronization
 
 - [akfaiz/carryover](https://github.com/akfaiz/carryover) — Game launcher that syncs your saves across PCs, Macs, Steam Deck and Android using your own cloud storage.
+- [rleeon/hoard](https://github.com/rleeon/hoard) — Free Automatic, versioned game save backup and sync for Windows, Linux, macOS, SteamOS, Brazzite.... Auto-detects 22,000+ games and any emulator. Use Hoard One Cloud, or self-host with no Hoard One account and no telemetry, just your server. Open source (AGPL-3.0).
 
 ## RSS, news & bookmarking
 
@@ -962,6 +963,7 @@ In the initial collection, the only project without an available README was [Sle
 - [isaac-btw/AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher) — A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.
 - [MatrixTM/MHDDoS](https://github.com/MatrixTM/MHDDoS) — Best DDoS Attack Script Python3, (Cyber / DDos) Attack With 60 Methods
 - [jobobby04/TachiyomiSYPreview](https://github.com/jobobby04/TachiyomiSYPreview) — A download host for TachiyomiSY Preview builds
+- [owncast/owncast](https://github.com/owncast/owncast) — Take control over your live stream video by running it yourself. Streaming + chat out of the box.
 
 <!-- CATALOG:END -->
 
