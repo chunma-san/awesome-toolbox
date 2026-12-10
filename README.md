@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 720 projects organized into 71 categories.
+- 721 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-10. 709 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-10. 710 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -52,7 +52,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Desktop, hardware & customization](#desktop-hardware--customization) (24)
 - [Android apps & launchers](#android-apps--launchers) (39)
 - [Android root, patches & stores](#android-root-patches--stores) (29)
-- [Browsers & web extensions](#browsers--web-extensions) (27)
+- [Browsers & web extensions](#browsers--web-extensions) (28)
 - [Privacy, DNS & security](#privacy-dns--security) (31)
 - [Messaging & file sharing](#messaging--file-sharing) (11)
 - [Networking, virtualization & remote access](#networking-virtualization--remote-access) (13)
@@ -515,6 +515,7 @@ In the initial collection, the only project without an available README was [Sle
 - [corbindavenport/just-the-browser](https://github.com/corbindavenport/just-the-browser) — Remove AI features, telemetry data reporting, sponsored content, product integrations, and other annoyances from web browsers.
 - [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) — Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.
 - [donlon/cloudflare-error-page](https://github.com/donlon/cloudflare-error-page) — ✅Browser ❌Cloudflare ✅Host — Generator for customized Cloudflare error pages. (unofficial)
+- [SomeNiceDude/Lost-Sword-Gallery](https://github.com/SomeNiceDude/Lost-Sword-Gallery) — Lost-Sword-Asset-Browser
 
 ## Privacy, DNS & security
 

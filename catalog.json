@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-10",
-  "total": 720,
-  "readmes": 709,
+  "total": 721,
+  "readmes": 710,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16180,6 +16180,27 @@
       "license": "MIT",
       "readmeStatus": "retrieved",
       "readmeUrl": "https://github.com/donlon/cloudflare-error-page#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: browser.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 721,
+      "name": "SomeNiceDude/Lost-Sword-Gallery",
+      "url": "https://github.com/SomeNiceDude/Lost-Sword-Gallery",
+      "category": "Browsers & web extensions",
+      "summary": "Lost-Sword-Asset-Browser",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [],
+      "language": "HTML",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-08-23T13:59:50Z",
+      "stars": 8,
+      "license": "Not specified",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/SomeNiceDude/Lost-Sword-Gallery#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: browser.",
         "Descriptive import only; no software was installed, executed or security-audited."
