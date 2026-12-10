@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-09",
-  "total": 719,
-  "readmes": 708,
+  "snapshot": "2026-12-10",
+  "total": 720,
+  "readmes": 709,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16161,6 +16161,27 @@
       "readmeUrl": "https://github.com/hellzerg/optimizer#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: privacy.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 720,
+      "name": "donlon/cloudflare-error-page",
+      "url": "https://github.com/donlon/cloudflare-error-page",
+      "category": "Browsers & web extensions",
+      "summary": "✅Browser ❌Cloudflare ✅Host — Generator for customized Cloudflare error pages. (unofficial)",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [],
+      "language": "HTML",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-07-06T15:55:44Z",
+      "stars": 6013,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/donlon/cloudflare-error-page#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: browser.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
