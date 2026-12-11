@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 721 projects organized into 71 categories.
+- 722 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-10. 710 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-11. 711 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -50,7 +50,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game mods & automation](#game-mods--automation) (28)
 - [Windows maintenance & installation](#windows-maintenance--installation) (24)
 - [Desktop, hardware & customization](#desktop-hardware--customization) (24)
-- [Android apps & launchers](#android-apps--launchers) (39)
+- [Android apps & launchers](#android-apps--launchers) (40)
 - [Android root, patches & stores](#android-root-patches--stores) (29)
 - [Browsers & web extensions](#browsers--web-extensions) (28)
 - [Privacy, DNS & security](#privacy-dns--security) (31)
@@ -453,6 +453,7 @@ In the initial collection, the only project without an available README was [Sle
 - [thtbee/nectarlink](https://github.com/thtbee/nectarlink) — Your Android phone and your Windows PC, working as one. Local-first, end-to-end encrypted, no account.
 - [keiyoushi/extensions-source](https://github.com/keiyoushi/extensions-source) — Source code of extensions in https://github.com/keiyoushi/extensions
 - [Minireel/HGhub](https://github.com/Minireel/HGhub) — YellowFruit third-party client
+- [tiann/iDroid](https://github.com/tiann/iDroid) — Open an app. You're in iOS.
 
 ## Android root, patches & stores
 

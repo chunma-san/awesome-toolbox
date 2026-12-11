@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-10",
-  "total": 721,
-  "readmes": 710,
+  "snapshot": "2026-12-11",
+  "total": 722,
+  "readmes": 711,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16203,6 +16203,32 @@
       "readmeUrl": "https://github.com/SomeNiceDude/Lost-Sword-Gallery#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: browser.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 722,
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "category": "Android apps & launchers",
+      "summary": "Open an app. You're in iOS.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Linux",
+        "macOS",
+        "Android",
+        "Docker"
+      ],
+      "language": "C++",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-11T14:28:56Z",
+      "stars": 7834,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/tiann/iDroid#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: android.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
