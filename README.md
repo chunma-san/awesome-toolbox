@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 724 projects organized into 71 categories.
+- 727 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-13. 713 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-13. 716 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -44,8 +44,8 @@ In the initial collection, the only project without an available README was [Sle
 - [Video downloads & media capture](#video-downloads--media-capture) (11)
 - [Discord & TeamSpeak](#discord--teamspeak) (44)
 - [Twitch & livestream tools](#twitch--livestream-tools) (10)
-- [Steam, game libraries & achievements](#steam-game-libraries--achievements) (25)
-- [PlayStation & emulation](#playstation--emulation) (42)
+- [Steam, game libraries & achievements](#steam-game-libraries--achievements) (26)
+- [PlayStation & emulation](#playstation--emulation) (43)
 - [AION 2 & Where Winds Meet](#aion-2--where-winds-meet) (10)
 - [Game mods & automation](#game-mods--automation) (28)
 - [Windows maintenance & installation](#windows-maintenance--installation) (24)
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (2)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (130)
+- [Other software & utilities](#other-software--utilities) (131)
 
 ## Anime, streaming & tracking
 
@@ -268,6 +268,7 @@ In the initial collection, the only project without an available README was [Sle
 - [mmvanheusden/SteamDepotDownloaderGUI](https://github.com/mmvanheusden/SteamDepotDownloaderGUI) — Downgrade Steam games to older versions with ease using DepotDownloader
 - [sassiestrhihno/boxshelf-beta](https://github.com/sassiestrhihno/boxshelf-beta) — Boxshelf public beta for Windows, Android (AYN Thor) and Linux / Steam Deck: a TV-style 3D box-art shelf for your emulators, Steam games and media apps.
 - [gunCannoli/steam-cartridges](https://github.com/gunCannoli/steam-cartridges) — Millennium plugin: Steam's own app page, Game Info, artwork and achievements for non-Steam games (beta)
+- [Neoexm/Shittim-Server](https://github.com/Neoexm/Shittim-Server) — Blue Archive Private Server For Steam
 
 ## PlayStation & emulation
 
@@ -313,6 +314,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo) — Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.
 - [earthonion/GarlicTransfer](https://github.com/earthonion/GarlicTransfer) — PS5 save download and upload tool
 - [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) — Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
+- [Melledy/Nebula](https://github.com/Melledy/Nebula) — A server emulator for the game Stella Sora
 
 ## AION 2 & Where Winds Meet
 
@@ -970,6 +972,7 @@ In the initial collection, the only project without an available README was [Sle
 - [owncast/owncast](https://github.com/owncast/owncast) — Take control over your live stream video by running it yourself. Streaming + chat out of the box.
 - [SalsaNOW/SalsaNOW](https://github.com/SalsaNOW/SalsaNOW) — SalsaNOW, the tool that sets up your GeForce NOW session experiences into local ones !
 - [skuza-oss/vodka](https://github.com/skuza-oss/vodka) — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
+- [veritr1x/reincomp](https://github.com/veritr1x/reincomp) — NieR Reincarnation as a native Windows/Linux program, by static recompilation
 
 <!-- CATALOG:END -->
 
