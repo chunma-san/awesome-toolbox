@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-13",
-  "total": 727,
-  "readmes": 716,
+  "total": 728,
+  "readmes": 717,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16341,6 +16341,30 @@
       "readmeUrl": "https://github.com/Neoexm/Shittim-Server#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: steam.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 728,
+      "name": "spin311/epic-free-games-claim",
+      "url": "https://github.com/spin311/epic-free-games-claim",
+      "category": "Browsers & web extensions",
+      "summary": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Android",
+        "Docker"
+      ],
+      "language": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-13T18:26:50Z",
+      "stars": 1481,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/spin311/epic-free-games-claim#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: browser extension, chrome extension, firefox addon, browser.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }

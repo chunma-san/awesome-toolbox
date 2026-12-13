@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 727 projects organized into 71 categories.
+- 728 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-13. 716 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-13. 717 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -52,7 +52,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Desktop, hardware & customization](#desktop-hardware--customization) (24)
 - [Android apps & launchers](#android-apps--launchers) (40)
 - [Android root, patches & stores](#android-root-patches--stores) (29)
-- [Browsers & web extensions](#browsers--web-extensions) (28)
+- [Browsers & web extensions](#browsers--web-extensions) (29)
 - [Privacy, DNS & security](#privacy-dns--security) (31)
 - [Messaging & file sharing](#messaging--file-sharing) (11)
 - [Networking, virtualization & remote access](#networking-virtualization--remote-access) (13)
@@ -519,6 +519,7 @@ In the initial collection, the only project without an available README was [Sle
 - [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) — Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.
 - [donlon/cloudflare-error-page](https://github.com/donlon/cloudflare-error-page) — ✅Browser ❌Cloudflare ✅Host — Generator for customized Cloudflare error pages. (unofficial)
 - [SomeNiceDude/Lost-Sword-Gallery](https://github.com/SomeNiceDude/Lost-Sword-Gallery) — Lost-Sword-Asset-Browser
+- [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) — Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).
 
 ## Privacy, DNS & security
 
