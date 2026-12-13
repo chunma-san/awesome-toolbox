@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-13",
-  "total": 723,
-  "readmes": 712,
+  "total": 724,
+  "readmes": 713,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16248,6 +16248,30 @@
       "license": "NOASSERTION",
       "readmeStatus": "retrieved",
       "readmeUrl": "https://github.com/SalsaNOW/SalsaNOW#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 724,
+      "name": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "category": "Other software & utilities",
+      "summary": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "language": "HLSL",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-12T20:19:20Z",
+      "stars": 6111,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/skuza-oss/vodka#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
