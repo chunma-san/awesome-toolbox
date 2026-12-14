@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-13",
-  "total": 728,
-  "readmes": 717,
+  "snapshot": "2026-12-14",
+  "total": 729,
+  "readmes": 718,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16365,6 +16365,29 @@
       "readmeUrl": "https://github.com/spin311/epic-free-games-claim#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: browser extension, chrome extension, firefox addon, browser.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 729,
+      "name": "dmlgzs/LurukaPS",
+      "url": "https://github.com/dmlgzs/LurukaPS",
+      "category": "PlayStation & emulation",
+      "summary": "Server emulator for Azur Promilia",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows"
+      ],
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-12T19:37:53Z",
+      "stars": 47,
+      "license": "AGPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/dmlgzs/LurukaPS#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: emulator.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }

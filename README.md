@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 728 projects organized into 71 categories.
+- 729 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-13. 717 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-14. 718 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -45,7 +45,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Discord & TeamSpeak](#discord--teamspeak) (44)
 - [Twitch & livestream tools](#twitch--livestream-tools) (10)
 - [Steam, game libraries & achievements](#steam-game-libraries--achievements) (26)
-- [PlayStation & emulation](#playstation--emulation) (43)
+- [PlayStation & emulation](#playstation--emulation) (44)
 - [AION 2 & Where Winds Meet](#aion-2--where-winds-meet) (10)
 - [Game mods & automation](#game-mods--automation) (28)
 - [Windows maintenance & installation](#windows-maintenance--installation) (24)
@@ -315,6 +315,7 @@ In the initial collection, the only project without an available README was [Sle
 - [earthonion/GarlicTransfer](https://github.com/earthonion/GarlicTransfer) — PS5 save download and upload tool
 - [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) — Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 - [Melledy/Nebula](https://github.com/Melledy/Nebula) — A server emulator for the game Stella Sora
+- [dmlgzs/LurukaPS](https://github.com/dmlgzs/LurukaPS) — Server emulator for Azur Promilia
 
 ## AION 2 & Where Winds Meet
 
