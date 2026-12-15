@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 729 projects organized into 71 categories.
+- 730 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-14. 718 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-15. 719 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (2)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (131)
+- [Other software & utilities](#other-software--utilities) (132)
 
 ## Anime, streaming & tracking
 
@@ -975,6 +975,7 @@ In the initial collection, the only project without an available README was [Sle
 - [SalsaNOW/SalsaNOW](https://github.com/SalsaNOW/SalsaNOW) — SalsaNOW, the tool that sets up your GeForce NOW session experiences into local ones !
 - [skuza-oss/vodka](https://github.com/skuza-oss/vodka) — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 - [veritr1x/reincomp](https://github.com/veritr1x/reincomp) — NieR Reincarnation as a native Windows/Linux program, by static recompilation
+- [geodox/ps5-discord-ng](https://github.com/geodox/ps5-discord-ng) — Native Discord enabler for Jailbroken PS5s
 
 <!-- CATALOG:END -->
 
