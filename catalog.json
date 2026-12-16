@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-16",
-  "total": 731,
-  "readmes": 720,
+  "total": 732,
+  "readmes": 721,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16432,6 +16432,27 @@
       "license": "MIT",
       "readmeStatus": "retrieved",
       "readmeUrl": "https://github.com/skicarver522/VI-Emotes#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 732,
+      "name": "iyear/tdl",
+      "url": "https://github.com/iyear/tdl",
+      "category": "Other software & utilities",
+      "summary": "📥 A Telegram toolkit written in Golang",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [],
+      "language": "Go",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-16T12:03:34Z",
+      "stars": 8411,
+      "license": "AGPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/iyear/tdl#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."

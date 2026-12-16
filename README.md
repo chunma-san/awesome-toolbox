@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 731 projects organized into 71 categories.
+- 732 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-16. 720 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-16. 721 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (2)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (133)
+- [Other software & utilities](#other-software--utilities) (134)
 
 ## Anime, streaming & tracking
 
@@ -977,6 +977,7 @@ In the initial collection, the only project without an available README was [Sle
 - [veritr1x/reincomp](https://github.com/veritr1x/reincomp) — NieR Reincarnation as a native Windows/Linux program, by static recompilation
 - [geodox/ps5-discord-ng](https://github.com/geodox/ps5-discord-ng) — Native Discord enabler for Jailbroken PS5s
 - [skicarver522/VI-Emotes](https://github.com/skicarver522/VI-Emotes) — A project related to other software & utilities; see its official documentation for details.
+- [iyear/tdl](https://github.com/iyear/tdl) — 📥 A Telegram toolkit written in Golang
 
 <!-- CATALOG:END -->
 
