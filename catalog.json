@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-16",
-  "total": 733,
-  "readmes": 722,
+  "total": 734,
+  "readmes": 723,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16478,6 +16478,29 @@
       "license": "GPL-3.0",
       "readmeStatus": "retrieved",
       "readmeUrl": "https://github.com/Equicord/Equicord-2#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 734,
+      "name": "krishnassh/gophertube",
+      "url": "https://github.com/krishnassh/gophertube",
+      "category": "Other software & utilities",
+      "summary": "A modern terminal user interface for searching and watching YouTube videos using mpv and chafa.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Linux"
+      ],
+      "language": "Go",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-16T05:00:56Z",
+      "stars": 566,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/krishnassh/gophertube#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
