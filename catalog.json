@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-16",
-  "total": 732,
-  "readmes": 721,
+  "total": 733,
+  "readmes": 722,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16453,6 +16453,31 @@
       "license": "AGPL-3.0",
       "readmeStatus": "retrieved",
       "readmeUrl": "https://github.com/iyear/tdl#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 733,
+      "name": "Equicord/Equicord-2",
+      "url": "https://github.com/Equicord/Equicord-2",
+      "category": "Other software & utilities",
+      "summary": "A project related to other software & utilities; see its official documentation for details.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "language": "Rust",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-16T15:08:10Z",
+      "stars": 62,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/Equicord/Equicord-2#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
