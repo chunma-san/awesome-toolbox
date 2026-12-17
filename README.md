@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 736 projects organized into 71 categories.
+- 744 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-17. 725 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-17. 733 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -50,13 +50,13 @@ In the initial collection, the only project without an available README was [Sle
 - [Game mods & automation](#game-mods--automation) (28)
 - [Windows maintenance & installation](#windows-maintenance--installation) (24)
 - [Desktop, hardware & customization](#desktop-hardware--customization) (24)
-- [Android apps & launchers](#android-apps--launchers) (40)
+- [Android apps & launchers](#android-apps--launchers) (41)
 - [Android root, patches & stores](#android-root-patches--stores) (29)
 - [Browsers & web extensions](#browsers--web-extensions) (29)
 - [Privacy, DNS & security](#privacy-dns--security) (31)
 - [Messaging & file sharing](#messaging--file-sharing) (11)
-- [Networking, virtualization & remote access](#networking-virtualization--remote-access) (13)
-- [Self-hosting, feeds & infrastructure](#self-hosting-feeds--infrastructure) (23)
+- [Networking, virtualization & remote access](#networking-virtualization--remote-access) (14)
+- [Self-hosting, feeds & infrastructure](#self-hosting-feeds--infrastructure) (25)
 - [Development, AI & security research](#development-ai--security-research) (22)
 - [Creative tools, documents & translation](#creative-tools-documents--translation) (16)
 - [Account tools, activation & verification](#account-tools-activation--verification) (12)
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (2)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (136)
+- [Other software & utilities](#other-software--utilities) (140)
 
 ## Anime, streaming & tracking
 
@@ -457,6 +457,7 @@ In the initial collection, the only project without an available README was [Sle
 - [keiyoushi/extensions-source](https://github.com/keiyoushi/extensions-source) — Source code of extensions in https://github.com/keiyoushi/extensions
 - [Minireel/HGhub](https://github.com/Minireel/HGhub) — YellowFruit third-party client
 - [tiann/iDroid](https://github.com/tiann/iDroid) — Open an app. You're in iOS.
+- [Sathvik-Rao/ClipCascade](https://github.com/Sathvik-Rao/ClipCascade) — ClipCascade is a lightweight utility that automatically syncs the clipboard across devices, no key press required.
 
 ## Android root, patches & stores
 
@@ -585,6 +586,7 @@ In the initial collection, the only project without an available README was [Sle
 - [winboat-org/winboat](https://github.com/winboat-org/winboat) — Run Windows apps on 🐧 Linux with ✨ seamless integration
 - [barry-ran/QtScrcpy](https://github.com/barry-ran/QtScrcpy) — Android real-time display control software
 - [LizardByte/Sunshine](https://github.com/LizardByte/Sunshine) — Self-hosted game stream host for Moonlight.
+- [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) — Self-hosted game stream host for Moonlight.
 
 ## Self-hosting, feeds & infrastructure
 
@@ -611,6 +613,8 @@ In the initial collection, the only project without an available README was [Sle
 - [peach-mitao/peach](https://github.com/peach-mitao/peach) — Peach: Local-first video metadata scraper and media manager.
 - [theNetworkChuck/gitea-guide](https://github.com/theNetworkChuck/gitea-guide) — Companion guide to NetworkChuck's self-hosted GitHub (Gitea) video: install, push your code, connect AI agents, mirror to GitHub, lock it down.
 - [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) — A free, self-hostable news aggregator…
+- [thomiceli/opengist](https://github.com/thomiceli/opengist) — Self-hosted pastebin powered by Git, open-source alternative to Github Gist.
+- [sassanix/Warracker](https://github.com/sassanix/Warracker) — 🛡️ Warracker is an open source, self-hostable warranty tracker to monitor expirations, store receipts, files. You own the data, your rules!
 
 ## Development, AI & security research
 
@@ -982,6 +986,10 @@ In the initial collection, the only project without an available README was [Sle
 - [iyear/tdl](https://github.com/iyear/tdl) — 📥 A Telegram toolkit written in Golang
 - [Equicord/Equicord-2](https://github.com/Equicord/Equicord-2) — A project related to other software & utilities; see its official documentation for details.
 - [krishnassh/gophertube](https://github.com/krishnassh/gophertube) — A modern terminal user interface for searching and watching YouTube videos using mpv and chafa.
+- [Gibus21250/Wakupator](https://github.com/Gibus21250/Wakupator) — Automatically starts machines based on incoming traffic, using smart local IP spoofing and Wake-on-LAN.
+- [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) — A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
+- [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy) — Send push notifications to your phone or desktop using PUT/POST
+- [asciimoo/nogon](https://github.com/asciimoo/nogon) — Your own search engine
 
 <!-- CATALOG:END -->
 

@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-17",
-  "total": 736,
-  "readmes": 725,
+  "total": 744,
+  "readmes": 733,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16554,6 +16554,206 @@
       "readmeUrl": "https://github.com/paperless-ngx/paperless-ngx#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: llm.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 737,
+      "name": "thomiceli/opengist",
+      "url": "https://github.com/thomiceli/opengist",
+      "category": "Self-hosting, feeds & infrastructure",
+      "summary": "Self-hosted pastebin powered by Git, open-source alternative to Github Gist.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Linux",
+        "Docker",
+        "Self-hosted"
+      ],
+      "language": "Go",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-17T02:33:01Z",
+      "stars": 3437,
+      "license": "AGPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/thomiceli/opengist#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: self-hosted.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 738,
+      "name": "Gibus21250/Wakupator",
+      "url": "https://github.com/Gibus21250/Wakupator",
+      "category": "Other software & utilities",
+      "summary": "Automatically starts machines based on incoming traffic, using smart local IP spoofing and Wake-on-LAN.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Linux"
+      ],
+      "language": "C",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-07T22:24:13Z",
+      "stars": 187,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/Gibus21250/Wakupator#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 739,
+      "name": "sassanix/Warracker",
+      "url": "https://github.com/sassanix/Warracker",
+      "category": "Self-hosting, feeds & infrastructure",
+      "summary": "🛡️ Warracker is an open source, self-hostable warranty tracker to monitor expirations, store receipts, files. You own the data, your rules!",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Docker",
+        "Self-hosted"
+      ],
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-16T21:12:14Z",
+      "stars": 1593,
+      "license": "AGPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/sassanix/Warracker#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: self-hosted.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 740,
+      "name": "reactive-resume/reactive-resume",
+      "url": "https://github.com/reactive-resume/reactive-resume",
+      "category": "Other software & utilities",
+      "summary": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Android",
+        "Docker",
+        "Self-hosted"
+      ],
+      "language": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-13T00:46:49Z",
+      "stars": 46673,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/reactive-resume/reactive-resume#readme",
+      "notes": [
+        "Overlapping signals; stored in general utilities without inventing a specific classification.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 741,
+      "name": "binwiederhier/ntfy",
+      "url": "https://github.com/binwiederhier/ntfy",
+      "category": "Other software & utilities",
+      "summary": "Send push notifications to your phone or desktop using PUT/POST",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Android"
+      ],
+      "language": "Go",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-16T22:30:33Z",
+      "stars": 36148,
+      "license": "Apache-2.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/binwiederhier/ntfy#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 742,
+      "name": "asciimoo/nogon",
+      "url": "https://github.com/asciimoo/nogon",
+      "category": "Other software & utilities",
+      "summary": "Your own search engine",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Docker"
+      ],
+      "language": "Go",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-16T18:15:36Z",
+      "stars": 6453,
+      "license": "AGPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/asciimoo/nogon#readme",
+      "notes": [
+        "Overlapping signals; stored in general utilities without inventing a specific classification.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 743,
+      "name": "SunshineStream/Sunshine",
+      "url": "https://github.com/SunshineStream/Sunshine",
+      "category": "Networking, virtualization & remote access",
+      "summary": "Self-hosted game stream host for Moonlight.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Docker",
+        "Self-hosted"
+      ],
+      "language": "C++",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-17T02:39:32Z",
+      "stars": 44987,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/SunshineStream/Sunshine#readme",
+      "notes": [
+        "Categorized from the more specific metadata phrase: remote desktop.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 744,
+      "name": "Sathvik-Rao/ClipCascade",
+      "url": "https://github.com/Sathvik-Rao/ClipCascade",
+      "category": "Android apps & launchers",
+      "summary": "ClipCascade is a lightweight utility that automatically syncs the clipboard across devices, no key press required.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Android",
+        "Docker"
+      ],
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-11-08T23:45:54Z",
+      "stars": 2009,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/Sathvik-Rao/ClipCascade#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: android.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
