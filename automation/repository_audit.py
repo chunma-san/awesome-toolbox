@@ -29,6 +29,11 @@ def availability(token, name):
             return "unavailable"
         if error.code == 451:
             return "restricted"
+        if error.code == 403:
+            payload = json.load(error)
+            if payload.get("message") == "Repository access blocked":
+                reason = (payload.get("block") or {}).get("reason")
+                return "restricted" if reason in {"dmca", "legal"} else "blocked"
         raise RuntimeError(f"GitHub returned HTTP {error.code} while checking {name}") from None
     return "unavailable" if repository["private"] else "available"
 
@@ -64,7 +69,7 @@ def main():
         raise ValueError("Unexpected catalog exports")
     api.publish(target, branch, base, files)
     api.verify(target, branch, files)
-    for state in ("available", "unavailable", "restricted"):
+    for state in ("available", "unavailable", "restricted", "blocked"):
         print(f"{state}: {sum(p['availability'] == state for p in db['projects'])}")
 
 

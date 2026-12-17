@@ -8,7 +8,7 @@
 
 # Awesome Toolbox
 
-A categorized collection of apps, self-hosted services, developer tools and gaming utilities, with a searchable black-and-red web catalog.
+A categorized collection of apps, self-hosted services, developer tools and gaming utilities, with a searchable web catalog.
 
 **[Explore the interactive catalog](https://chunma-san.github.io/awesome-toolbox/)** · [JSON data](catalog.json) · [CSV data](catalog.csv) · [Contribute](CONTRIBUTING.md)
 

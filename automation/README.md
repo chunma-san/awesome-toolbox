@@ -40,7 +40,7 @@ Revoke or replace the credential if needed; a failed authorization leaves new st
 
 ## Tests
 
-The repository availability audit can run after the importer on the same timer. Run `python3 repository_audit.py --config /path/to/config.json`. It checks every catalog entry once per UTC day and publishes the result only after the full scan succeeds. GitHub HTTP 404 responses and private repositories are shown as **Unavailable on GitHub**. A 404 can also mean the repository became private or its original URL stopped resolving. HTTP 451 is shown as **Legally restricted**. Authentication, rate-limit and temporary service errors leave the last published results intact.
+The repository availability audit can run after the importer on the same timer. Run `python3 repository_audit.py --config /path/to/config.json`. It checks every catalog entry once per UTC day and publishes the result only after the full scan succeeds. GitHub HTTP 404 responses and private repositories are shown as **Unavailable on GitHub**. A 404 can also mean the repository became private or its original URL stopped resolving. Explicit GitHub blocks are shown as **Blocked by GitHub** or **Legally restricted** when GitHub gives a legal reason. HTTP 451 is also treated as a legal restriction. Authentication, rate-limit and temporary service errors leave the last published results intact.
 
 The audit keeps entries in their original categories and adds availability filters to the website. It does not remove stars or download archived source code. Add `--force` to repeat the scan on the same day.
 
