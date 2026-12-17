@@ -40,6 +40,10 @@ Revoke or replace the credential if needed; a failed authorization leaves new st
 
 ## Tests
 
+The repository availability audit can run after the importer on the same timer. Run `python3 repository_audit.py --config /path/to/config.json`. It checks every catalog entry once per UTC day and publishes the result only after the full scan succeeds. GitHub HTTP 404 responses and private repositories are shown as **Unavailable on GitHub**. A 404 can also mean the repository became private or its original URL stopped resolving. HTTP 451 is shown as **Legally restricted**. Authentication, rate-limit and temporary service errors leave the last published results intact.
+
+The audit keeps entries in their original categories and adds availability filters to the website. It does not remove stars or download archived source code. Add `--force` to repeat the scan on the same day.
+
 Run `python3 -m unittest discover -s automation -p 'test_*.py'`. Tests cover publication failure, verification failure, private repositories, ambiguous classification, duplicate imports, and retrying an already published project.
 
 ## Owned public projects and profile
