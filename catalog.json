@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-16",
-  "total": 734,
-  "readmes": 723,
+  "snapshot": "2026-12-17",
+  "total": 736,
+  "readmes": 725,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -16503,6 +16503,57 @@
       "readmeUrl": "https://github.com/krishnassh/gophertube#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 735,
+      "name": "FreshRSS/FreshRSS",
+      "url": "https://github.com/FreshRSS/FreshRSS",
+      "category": "Self-hosting, feeds & infrastructure",
+      "summary": "A free, self-hostable news aggregator…",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Android",
+        "Docker",
+        "Self-hosted"
+      ],
+      "language": "PHP",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-16T09:13:21Z",
+      "stars": 16799,
+      "license": "AGPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/FreshRSS/FreshRSS#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: self-hosted, rss.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 736,
+      "name": "paperless-ngx/paperless-ngx",
+      "url": "https://github.com/paperless-ngx/paperless-ngx",
+      "category": "Development, AI & security research",
+      "summary": "A community-supported supercharged document management system: scan, index and archive all your documents",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Docker"
+      ],
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-17T00:48:18Z",
+      "stars": 49385,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/paperless-ngx/paperless-ngx#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: llm.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
