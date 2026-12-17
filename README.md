@@ -999,7 +999,7 @@ An optional server-side importer reads new public stars, categorizes projects fr
 
 ## Local development
 
-Open `index.html` in a browser. After editing `catalog.json` or `catalog.template.html`, run `node build.cjs` to rebuild the embedded catalog. No packages are required.
+Open `index.html` in a browser. After editing `catalog.json` or `catalog.template.html`, run `python automation/catalog.py` to regenerate the website, CSV export and README catalog together. Run `python automation/catalog.py --check` to check for stale files. Both commands work offline with Python 3.10 or later.
 
 ## License
 
