@@ -9979,7 +9979,7 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "owned": true,
-      "availability": "available"
+      "availability": "unavailable"
     },
     {
       "number": 444,
@@ -10005,7 +10005,7 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "owned": true,
-      "availability": "available"
+      "availability": "unavailable"
     },
     {
       "number": 445,
@@ -10032,7 +10032,7 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "owned": true,
-      "availability": "available"
+      "availability": "unavailable"
     },
     {
       "number": 446,
@@ -10058,7 +10058,7 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "owned": true,
-      "availability": "available"
+      "availability": "unavailable"
     },
     {
       "number": 447,
@@ -10084,7 +10084,7 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "owned": true,
-      "availability": "available"
+      "availability": "unavailable"
     },
     {
       "number": 448,
@@ -10110,7 +10110,7 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "owned": true,
-      "availability": "available"
+      "availability": "unavailable"
     },
     {
       "number": 449,
@@ -10137,7 +10137,7 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "owned": true,
-      "availability": "available"
+      "availability": "unavailable"
     },
     {
       "number": 450,
@@ -10164,7 +10164,7 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "owned": true,
-      "availability": "available"
+      "availability": "unavailable"
     },
     {
       "number": 451,
@@ -10190,7 +10190,7 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "owned": true,
-      "availability": "available"
+      "availability": "unavailable"
     },
     {
       "number": 452,
@@ -10216,7 +10216,7 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "owned": true,
-      "availability": "available"
+      "availability": "unavailable"
     },
     {
       "number": 453,
@@ -17502,5 +17502,5 @@
       "availability": "available"
     }
   ],
-  "availabilityChecked": "2026-12-17"
+  "availabilityChecked": "2026-12-18"
 }
