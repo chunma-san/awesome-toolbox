@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-17",
-  "total": 744,
-  "readmes": 733,
+  "snapshot": "2026-12-18",
+  "total": 746,
+  "readmes": 735,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -17500,6 +17500,54 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "availability": "available"
+    },
+    {
+      "number": 745,
+      "name": "razeNFR/XtraPlus-Desktop",
+      "url": "https://github.com/razeNFR/XtraPlus-Desktop",
+      "category": "Twitch & livestream tools",
+      "summary": "Third-party Twitch client for Windows",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Android"
+      ],
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-17T20:43:16Z",
+      "stars": 53,
+      "license": "AGPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/razeNFR/XtraPlus-Desktop#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: twitch.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 746,
+      "name": "razeNFR/XtraPlus",
+      "url": "https://github.com/razeNFR/XtraPlus",
+      "category": "Other software & utilities",
+      "summary": "Third-party Twitch client for Android TV & Mobile",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Android"
+      ],
+      "language": "Kotlin",
+      "archived": false,
+      "fork": true,
+      "pushed": "2026-12-17T10:23:31Z",
+      "stars": 223,
+      "license": "AGPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/razeNFR/XtraPlus#readme",
+      "notes": [
+        "Overlapping signals; stored in general utilities without inventing a specific classification.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
     }
   ],
   "availabilityChecked": "2026-12-18"

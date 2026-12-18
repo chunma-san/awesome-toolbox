@@ -743,3 +743,5 @@
 "asciimoo/nogon","Other software & utilities","Your own search engine","Windows, Linux, macOS, Docker","False","False","2026-12-16T18:15:36Z","retrieved","https://github.com/asciimoo/nogon"
 "SunshineStream/Sunshine","Networking, virtualization & remote access","Self-hosted game stream host for Moonlight.","Windows, Linux, macOS, Docker, Self-hosted","False","False","2026-12-17T02:39:32Z","retrieved","https://github.com/SunshineStream/Sunshine"
 "Sathvik-Rao/ClipCascade","Android apps & launchers","ClipCascade is a lightweight utility that automatically syncs the clipboard across devices, no key press required.","Windows, Linux, macOS, Android, Docker","False","False","2026-11-08T23:45:54Z","retrieved","https://github.com/Sathvik-Rao/ClipCascade"
+"razeNFR/XtraPlus-Desktop","Twitch & livestream tools","Third-party Twitch client for Windows","Windows, Android","False","False","2026-12-17T20:43:16Z","retrieved","https://github.com/razeNFR/XtraPlus-Desktop"
+"razeNFR/XtraPlus","Other software & utilities","Third-party Twitch client for Android TV & Mobile","Windows, Android","False","True","2026-12-17T10:23:31Z","retrieved","https://github.com/razeNFR/XtraPlus"

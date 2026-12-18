@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 744 projects organized into 71 categories.
+- 746 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-17. 733 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-18. 735 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -43,7 +43,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Music, podcasts & media players](#music-podcasts--media-players) (32)
 - [Video downloads & media capture](#video-downloads--media-capture) (11)
 - [Discord & TeamSpeak](#discord--teamspeak) (44)
-- [Twitch & livestream tools](#twitch--livestream-tools) (10)
+- [Twitch & livestream tools](#twitch--livestream-tools) (11)
 - [Steam, game libraries & achievements](#steam-game-libraries--achievements) (26)
 - [PlayStation & emulation](#playstation--emulation) (44)
 - [AION 2 & Where Winds Meet](#aion-2--where-winds-meet) (10)
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (2)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (140)
+- [Other software & utilities](#other-software--utilities) (141)
 
 ## Anime, streaming & tracking
 
@@ -240,6 +240,7 @@ In the initial collection, the only project without an available README was [Sle
 - [besuper/TwitchNoSub](https://github.com/besuper/TwitchNoSub) — An extension to watch sub only VOD on Twitch
 - [pixeltris/TwitchAdSolutions](https://github.com/pixeltris/TwitchAdSolutions) — Archived collection of Twitch ad-blocking scripts and playback workarounds.
 - [crackededed/Xtra](https://github.com/crackededed/Xtra) — Third-party Twitch client for Android
+- [razeNFR/XtraPlus-Desktop](https://github.com/razeNFR/XtraPlus-Desktop) — Third-party Twitch client for Windows
 
 ## Steam, game libraries & achievements
 
@@ -990,6 +991,7 @@ In the initial collection, the only project without an available README was [Sle
 - [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) — A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
 - [binwiederhier/ntfy](https://github.com/binwiederhier/ntfy) — Send push notifications to your phone or desktop using PUT/POST
 - [asciimoo/nogon](https://github.com/asciimoo/nogon) — Your own search engine
+- [razeNFR/XtraPlus](https://github.com/razeNFR/XtraPlus) — Third-party Twitch client for Android TV & Mobile
 
 <!-- CATALOG:END -->
 
