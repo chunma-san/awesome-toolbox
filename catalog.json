@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-19",
-  "total": 749,
-  "readmes": 738,
+  "total": 755,
+  "readmes": 744,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -17621,6 +17621,141 @@
       "readmeUrl": "https://github.com/azakhary/humanoit#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 750,
+      "name": "nobbyfix/AzurLane-AssetDownloader",
+      "url": "https://github.com/nobbyfix/AzurLane-AssetDownloader",
+      "category": "Other software & utilities",
+      "summary": "python tool to download azurlane assets and extract images",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Android"
+      ],
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-16T16:38:16Z",
+      "stars": 58,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/nobbyfix/AzurLane-AssetDownloader#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 751,
+      "name": "Fernando2603/AzurLane",
+      "url": "https://github.com/Fernando2603/AzurLane",
+      "category": "Other software & utilities",
+      "summary": "Azur Lane Resources",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [],
+      "language": "Not specified",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-17T03:01:57Z",
+      "stars": 154,
+      "license": "Not specified",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/Fernando2603/AzurLane#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 752,
+      "name": "catgirl-systems/belfast",
+      "url": "https://github.com/catgirl-systems/belfast",
+      "category": "Other software & utilities",
+      "summary": "Reimplementation of a server for Azur Lane",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [],
+      "language": "Go",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-11-21T19:52:44Z",
+      "stars": 173,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/catgirl-systems/belfast#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 753,
+      "name": "Moli13337/Azurlane-9.7.205",
+      "url": "https://github.com/Moli13337/Azurlane-9.7.205",
+      "category": "Other software & utilities",
+      "summary": "AzurLane game private server.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [],
+      "language": "Kotlin",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-06-24T12:01:52Z",
+      "stars": 281,
+      "license": "Not specified",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/Moli13337/Azurlane-9.7.205#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 754,
+      "name": "Narux722/belfast-chronicle",
+      "url": "https://github.com/Narux722/belfast-chronicle",
+      "category": "Game servers & multiplayer tools",
+      "summary": "Single-player Azur Lane server built on belfast: past events playable again in chronological rotations, for the EN client 9.4.85",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Android"
+      ],
+      "language": "Go",
+      "archived": false,
+      "fork": true,
+      "pushed": "2026-12-19T06:01:28Z",
+      "stars": 3,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/Narux722/belfast-chronicle#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: game server.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 755,
+      "name": "Forlorn01/PrivateDock",
+      "url": "https://github.com/Forlorn01/PrivateDock",
+      "category": "Anime, streaming & tracking",
+      "summary": "A server software reimplementation for a certain anime-ship game.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Android"
+      ],
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-02T17:40:01Z",
+      "stars": 23,
+      "license": "AGPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/Forlorn01/PrivateDock#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: anime.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }

@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 749 projects organized into 71 categories.
+- 755 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-19. 738 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-19. 744 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -38,7 +38,7 @@ In the initial collection, the only project without an available README was [Sle
 
 ## Contents
 
-- [Anime, streaming & tracking](#anime-streaming--tracking) (19)
+- [Anime, streaming & tracking](#anime-streaming--tracking) (20)
 - [Manga, novels & reading](#manga-novels--reading) (17)
 - [Music, podcasts & media players](#music-podcasts--media-players) (32)
 - [Video downloads & media capture](#video-downloads--media-capture) (11)
@@ -86,10 +86,10 @@ In the initial collection, the only project without an available README was [Sle
 - [Media servers & streaming infrastructure](#media-servers--streaming-infrastructure) (1)
 - [Browser privacy & ad blocking](#browser-privacy--ad-blocking) (2)
 - [Game engines & development](#game-engines--development) (1)
-- [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (2)
+- [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (3)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (143)
+- [Other software & utilities](#other-software--utilities) (147)
 
 ## Anime, streaming & tracking
 
@@ -112,6 +112,7 @@ In the initial collection, the only project without an available README was [Sle
 - [cenodude/CrossWatch](https://github.com/cenodude/CrossWatch) — Synchronize your data across media servers, media agents and trackers. Keep your movies and shows in sync, no matter where you watch.
 - [EpinelPS/EpinelPS](https://github.com/EpinelPS/EpinelPS) — A private server for some anime game
 - [propanisen/Grasscutter](https://github.com/propanisen/Grasscutter) — Grasscutter 7.3.0: private server for the anime game with the emergency food, focused on playing the story
+- [Forlorn01/PrivateDock](https://github.com/Forlorn01/PrivateDock) — A server software reimplementation for a certain anime-ship game.
 
 ## Manga, novels & reading
 
@@ -837,6 +838,7 @@ In the initial collection, the only project without an available README was [Sle
 
 - [azerothcore/azerothcore-wotlk](https://github.com/azerothcore/azerothcore-wotlk) — Complete Open Source and Modular solution for MMO
 - [bc160201983/gowa-community-server](https://github.com/bc160201983/gowa-community-server) — Self-hosted community multiplayer server for the God of War: Ascension PC port (unofficial fan project)
+- [Narux722/belfast-chronicle](https://github.com/Narux722/belfast-chronicle) — Single-player Azur Lane server built on belfast: past events playable again in chronological rotations, for the EN client 9.4.85
 
 ## Device firmware & embedded systems
 
@@ -995,6 +997,10 @@ In the initial collection, the only project without an available README was [Sle
 - [razeNFR/XtraPlus](https://github.com/razeNFR/XtraPlus) — Third-party Twitch client for Android TV & Mobile
 - [getlantern/lantern](https://github.com/getlantern/lantern) — Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.
 - [azakhary/humanoit](https://github.com/azakhary/humanoit) — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
+- [nobbyfix/AzurLane-AssetDownloader](https://github.com/nobbyfix/AzurLane-AssetDownloader) — python tool to download azurlane assets and extract images
+- [Fernando2603/AzurLane](https://github.com/Fernando2603/AzurLane) — Azur Lane Resources
+- [catgirl-systems/belfast](https://github.com/catgirl-systems/belfast) — Reimplementation of a server for Azur Lane
+- [Moli13337/Azurlane-9.7.205](https://github.com/Moli13337/Azurlane-9.7.205) — AzurLane game private server.
 
 <!-- CATALOG:END -->
 
