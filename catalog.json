@@ -11349,7 +11349,7 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "owned": true,
-      "availability": "available"
+      "availability": "unavailable"
     },
     {
       "number": 497,
@@ -17523,7 +17523,8 @@
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: twitch.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 746,
@@ -17547,7 +17548,8 @@
       "notes": [
         "Overlapping signals; stored in general utilities without inventing a specific classification.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 747,
@@ -17573,8 +17575,9 @@
       "notes": [
         "Overlapping signals; stored in general utilities without inventing a specific classification.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     }
   ],
-  "availabilityChecked": "2026-12-18"
+  "availabilityChecked": "2026-12-19"
 }
