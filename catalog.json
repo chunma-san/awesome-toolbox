@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-19",
-  "total": 755,
-  "readmes": 744,
+  "total": 756,
+  "readmes": 745,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -17756,6 +17756,30 @@
       "readmeUrl": "https://github.com/Forlorn01/PrivateDock#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: anime.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 756,
+      "name": "gouluanjiang/azurlane-l2d-gallery",
+      "url": "https://github.com/gouluanjiang/azurlane-l2d-gallery",
+      "category": "Git, CI & release automation",
+      "summary": "A project related to git, ci & release automation; see its official documentation for details.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-19T07:52:44Z",
+      "stars": 29,
+      "license": "Not specified",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/gouluanjiang/azurlane-l2d-gallery#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: github actions.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
