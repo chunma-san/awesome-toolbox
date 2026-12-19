@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-19",
-  "total": 748,
-  "readmes": 737,
+  "total": 749,
+  "readmes": 738,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -17600,6 +17600,27 @@
       "readmeUrl": "https://github.com/propanisen/Grasscutter#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: anime.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 749,
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "category": "Other software & utilities",
+      "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [],
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-18T23:24:22Z",
+      "stars": 2489,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/azakhary/humanoit#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }

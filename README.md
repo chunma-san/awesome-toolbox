@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 748 projects organized into 71 categories.
+- 749 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-19. 737 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-19. 738 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (2)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (142)
+- [Other software & utilities](#other-software--utilities) (143)
 
 ## Anime, streaming & tracking
 
@@ -994,6 +994,7 @@ In the initial collection, the only project without an available README was [Sle
 - [asciimoo/nogon](https://github.com/asciimoo/nogon) — Your own search engine
 - [razeNFR/XtraPlus](https://github.com/razeNFR/XtraPlus) — Third-party Twitch client for Android TV & Mobile
 - [getlantern/lantern](https://github.com/getlantern/lantern) — Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.
+- [azakhary/humanoit](https://github.com/azakhary/humanoit) — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
 
 <!-- CATALOG:END -->
 
