@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-18",
-  "total": 747,
-  "readmes": 736,
+  "snapshot": "2026-12-19",
+  "total": 748,
+  "readmes": 737,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -17577,6 +17577,31 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "availability": "available"
+    },
+    {
+      "number": 748,
+      "name": "propanisen/Grasscutter",
+      "url": "https://github.com/propanisen/Grasscutter",
+      "category": "Anime, streaming & tracking",
+      "summary": "Grasscutter 7.3.0: private server for the anime game with the emergency food, focused on playing the story",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "Android"
+      ],
+      "language": "Java",
+      "archived": false,
+      "fork": true,
+      "pushed": "2026-12-18T21:17:06Z",
+      "stars": 6,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/propanisen/Grasscutter#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: anime.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
     }
   ],
   "availabilityChecked": "2026-12-19"
