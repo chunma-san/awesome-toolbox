@@ -1017,7 +1017,7 @@ Open `index.html` in a browser. After editing `catalog.json` or `catalog.templat
 
 ## License
 
-Original catalog code and editorial content are available under the MIT license. Linked projects, their names and trademarks remain the property of their respective owners and retain their own licenses.
+Owner-controlled catalog code and editorial content in this revision are available under MITNC-1.0. See [LICENSING.md](LICENSING.md) for scope and earlier grants. Linked projects, their names and trademarks retain their own licenses and rights.
 
 <!-- project-maintainer-credit -->
 ## Contributors
@@ -1025,3 +1025,9 @@ Original catalog code and editorial content are available under the MIT license.
 - [chunma-san](https://github.com/chunma-san) — Project maintenance and development.
 
 Original contributors retain their authorship and license notices. See the repository history for individual contributions.
+
+<!-- owner-license:start -->
+## Owner license
+
+[MITNC-1.0](LICENSE) applies to original work controlled by [chunma-san](https://github.com/chunma-san). See [LICENSING.md](LICENSING.md) for scope, third-party notices and earlier grants.
+<!-- owner-license:end -->
