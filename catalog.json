@@ -17601,7 +17601,8 @@
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: anime.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 749,
@@ -17622,7 +17623,8 @@
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 750,
@@ -17645,7 +17647,8 @@
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 751,
@@ -17666,7 +17669,8 @@
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 752,
@@ -17687,7 +17691,8 @@
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 753,
@@ -17708,7 +17713,8 @@
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 754,
@@ -17731,7 +17737,8 @@
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: game server.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 755,
@@ -17757,7 +17764,8 @@
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: anime.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 756,
@@ -17781,8 +17789,9 @@
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: github actions.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     }
   ],
-  "availabilityChecked": "2026-12-19"
+  "availabilityChecked": "2026-12-20"
 }
