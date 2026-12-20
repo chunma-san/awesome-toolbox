@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-19",
-  "total": 756,
-  "readmes": 745,
+  "snapshot": "2026-12-20",
+  "total": 757,
+  "readmes": 746,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -17791,6 +17791,31 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "availability": "available"
+    },
+    {
+      "number": 757,
+      "name": "rustyardorg/rustyard",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "category": "Linux distributions & package managers",
+      "summary": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "language": "Rust",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-20T00:32:53Z",
+      "stars": 695,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/rustyardorg/rustyard#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: package manager.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
     }
   ],
   "availabilityChecked": "2026-12-20"
