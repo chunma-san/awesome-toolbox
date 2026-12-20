@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-20",
-  "total": 757,
-  "readmes": 746,
+  "total": 758,
+  "readmes": 747,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -17814,6 +17814,29 @@
       "readmeUrl": "https://github.com/rustyardorg/rustyard#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: package manager.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 758,
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "category": "Other software & utilities",
+      "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Self-hosted"
+      ],
+      "language": "Not specified",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-19T13:25:03Z",
+      "stars": 3143,
+      "license": "NOASSERTION",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/the-shop/mitnc#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }

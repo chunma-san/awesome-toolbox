@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 757 projects organized into 71 categories.
+- 758 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-20. 746 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-20. 747 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (3)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (147)
+- [Other software & utilities](#other-software--utilities) (148)
 
 ## Anime, streaming & tracking
 
@@ -1003,6 +1003,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Fernando2603/AzurLane](https://github.com/Fernando2603/AzurLane) — Azur Lane Resources
 - [catgirl-systems/belfast](https://github.com/catgirl-systems/belfast) — Reimplementation of a server for Azur Lane
 - [Moli13337/Azurlane-9.7.205](https://github.com/Moli13337/Azurlane-9.7.205) — AzurLane game private server.
+- [the-shop/mitnc](https://github.com/the-shop/mitnc) — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
 <!-- CATALOG:END -->
 
