@@ -17815,7 +17815,8 @@
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: package manager.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 758,
@@ -17838,8 +17839,9 @@
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     }
   ],
-  "availabilityChecked": "2026-12-20"
+  "availabilityChecked": "2026-12-21"
 }
