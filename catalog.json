@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-21",
-  "total": 762,
-  "readmes": 751,
+  "total": 763,
+  "readmes": 752,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -17944,6 +17944,27 @@
       "readmeUrl": "https://github.com/getagentseal/codeburn#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: ai coding.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 763,
+      "name": "blader/humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "category": "Development, AI & security research",
+      "summary": "Agent skill that removes signs of AI-generated writing from text",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [],
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-19T23:47:48Z",
+      "stars": 83216,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/blader/humanizer#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: llm.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }

@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 762 projects organized into 71 categories.
+- 763 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-21. 751 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-21. 752 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -57,7 +57,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Messaging & file sharing](#messaging--file-sharing) (11)
 - [Networking, virtualization & remote access](#networking-virtualization--remote-access) (14)
 - [Self-hosting, feeds & infrastructure](#self-hosting-feeds--infrastructure) (25)
-- [Development, AI & security research](#development-ai--security-research) (23)
+- [Development, AI & security research](#development-ai--security-research) (24)
 - [Creative tools, documents & translation](#creative-tools-documents--translation) (16)
 - [Account tools, activation & verification](#account-tools-activation--verification) (12)
 - [Curated lists & learning resources](#curated-lists--learning-resources) (20)
@@ -644,6 +644,7 @@ In the initial collection, the only project without an available README was [Sle
 - [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) — An AI prompt optimizer for writing better prompts and getting better AI results.
 - [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) — A community-supported supercharged document management system: scan, index and archive all your documents
 - [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) — ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
+- [blader/humanizer](https://github.com/blader/humanizer) — Agent skill that removes signs of AI-generated writing from text
 
 ## Creative tools, documents & translation
 
