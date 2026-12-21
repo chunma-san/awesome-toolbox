@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 759 projects organized into 71 categories.
+- 762 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-21. 748 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-21. 751 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -78,7 +78,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Home automation & IoT](#home-automation--iot) (2)
 - [APIs, SDKs & integrations](#apis-sdks--integrations) (2)
 - [CLI, terminal & shell tools](#cli-terminal--shell-tools) (2)
-- [AI assistants & coding tools](#ai-assistants--coding-tools) (4)
+- [AI assistants & coding tools](#ai-assistants--coding-tools) (5)
 - [GitHub profiles & README tools](#github-profiles--readme-tools) (1)
 - [Git, CI & release automation](#git-ci--release-automation) (3)
 - [Translation, subtitles & accessibility](#translation-subtitles--accessibility) (1)
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (3)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (148)
+- [Other software & utilities](#other-software--utilities) (150)
 
 ## Anime, streaming & tracking
 
@@ -802,6 +802,7 @@ In the initial collection, the only project without an available README was [Sle
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) — Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk) — CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 - [xop01/ai_goodpractice](https://github.com/xop01/ai_goodpractice) — full guide to help you integrate AI in your workflow, for both beginners and experienced users
+- [getagentseal/codeburn](https://github.com/getagentseal/codeburn) — Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn
 
 ## GitHub profiles & README tools
 
@@ -1005,6 +1006,8 @@ In the initial collection, the only project without an available README was [Sle
 - [catgirl-systems/belfast](https://github.com/catgirl-systems/belfast) — Reimplementation of a server for Azur Lane
 - [Moli13337/Azurlane-9.7.205](https://github.com/Moli13337/Azurlane-9.7.205) — AzurLane game private server.
 - [the-shop/mitnc](https://github.com/the-shop/mitnc) — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+- [openai/codex-action](https://github.com/openai/codex-action) — A project related to other software & utilities; see its official documentation for details.
+- [kenn-io/agentsview](https://github.com/kenn-io/agentsview) — Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents.
 
 <!-- CATALOG:END -->
 

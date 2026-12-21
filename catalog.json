@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-21",
-  "total": 759,
-  "readmes": 748,
+  "total": 762,
+  "readmes": 751,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -17866,6 +17866,84 @@
       "readmeUrl": "https://github.com/cheaper-inference/OmniRoute#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: llm.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 760,
+      "name": "openai/codex-action",
+      "url": "https://github.com/openai/codex-action",
+      "category": "Other software & utilities",
+      "summary": "A project related to other software & utilities; see its official documentation for details.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Docker",
+        "Self-hosted"
+      ],
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-18T20:24:14Z",
+      "stars": 1341,
+      "license": "Apache-2.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/openai/codex-action#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 761,
+      "name": "kenn-io/agentsview",
+      "url": "https://github.com/kenn-io/agentsview",
+      "category": "Other software & utilities",
+      "summary": "Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Docker"
+      ],
+      "language": "Go",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-21T18:51:54Z",
+      "stars": 6759,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/kenn-io/agentsview#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 762,
+      "name": "getagentseal/codeburn",
+      "url": "https://github.com/getagentseal/codeburn",
+      "category": "AI assistants & coding tools",
+      "summary": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "language": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-19T19:21:16Z",
+      "stars": 12160,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/getagentseal/codeburn#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: ai coding.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
