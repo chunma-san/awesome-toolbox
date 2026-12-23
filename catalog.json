@@ -16999,7 +16999,7 @@
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
-      "availability": "available"
+      "availability": "restricted"
     },
     {
       "number": 725,
@@ -17974,5 +17974,5 @@
       "availability": "available"
     }
   ],
-  "availabilityChecked": "2026-12-22"
+  "availabilityChecked": "2026-12-23"
 }
