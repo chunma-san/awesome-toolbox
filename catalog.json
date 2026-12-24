@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-24",
-  "total": 764,
-  "readmes": 753,
+  "total": 766,
+  "readmes": 755,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -17996,6 +17996,54 @@
       "readmeUrl": "https://github.com/reiserFSs/InfiniteLoop#readme",
       "notes": [
         "Overlapping signals; stored in general utilities without inventing a specific classification.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 765,
+      "name": "KarmaDevz/GeForce-NOW-Rich-Presence",
+      "url": "https://github.com/KarmaDevz/GeForce-NOW-Rich-Presence",
+      "category": "Discord & TeamSpeak",
+      "summary": "Rich Presence GeForce NOW for Discord. Automatically show your games as real presence on Discord. Detect games on Discord using GeForce NOW: Perfect for Discord Quest, Gamers and Streamers",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-13T03:57:40Z",
+      "stars": 96,
+      "license": "NOASSERTION",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/KarmaDevz/GeForce-NOW-Rich-Presence#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: discord.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 766,
+      "name": "PierreBeucher/cloudypad",
+      "url": "https://github.com/PierreBeucher/cloudypad",
+      "category": "Networking, virtualization & remote access",
+      "summary": "Free, Open Source alternative to GeForce Now, Blacknut and similar Cloud Gaming platforms. Deploy your own gaming gear in the Cloud ! 🎮 ⛅",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Docker"
+      ],
+      "language": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-11-20T08:05:14Z",
+      "stars": 1004,
+      "license": "AGPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/PierreBeucher/cloudypad#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: remote desktop.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }

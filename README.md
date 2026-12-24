@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 764 projects organized into 71 categories.
+- 766 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-24. 753 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-24. 755 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -42,7 +42,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Manga, novels & reading](#manga-novels--reading) (17)
 - [Music, podcasts & media players](#music-podcasts--media-players) (32)
 - [Video downloads & media capture](#video-downloads--media-capture) (11)
-- [Discord & TeamSpeak](#discord--teamspeak) (44)
+- [Discord & TeamSpeak](#discord--teamspeak) (45)
 - [Twitch & livestream tools](#twitch--livestream-tools) (11)
 - [Steam, game libraries & achievements](#steam-game-libraries--achievements) (26)
 - [PlayStation & emulation](#playstation--emulation) (44)
@@ -55,7 +55,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Browsers & web extensions](#browsers--web-extensions) (29)
 - [Privacy, DNS & security](#privacy-dns--security) (31)
 - [Messaging & file sharing](#messaging--file-sharing) (11)
-- [Networking, virtualization & remote access](#networking-virtualization--remote-access) (14)
+- [Networking, virtualization & remote access](#networking-virtualization--remote-access) (15)
 - [Self-hosting, feeds & infrastructure](#self-hosting-feeds--infrastructure) (25)
 - [Development, AI & security research](#development-ai--security-research) (24)
 - [Creative tools, documents & translation](#creative-tools-documents--translation) (16)
@@ -229,6 +229,7 @@ In the initial collection, the only project without an available README was [Sle
 - [ItzMeShadow999/BadgeMaxxer](https://github.com/ItzMeShadow999/BadgeMaxxer) — Discord badge leveling tool, fabricates game time, game variety and Go Live stream activity!
 - [mezotv/discord-badges](https://github.com/mezotv/discord-badges) — A collection of all the Discord badges and how to get your hands on them! Including the new discord guild clans and the new Discord Nitro Badge..
 - [aboveproof/BadgeFarmer](https://github.com/aboveproof/BadgeFarmer) — Equicord userplugin that automates progression for Discord profile badges, including Game Time, Game Variety, and Streaming.
+- [KarmaDevz/GeForce-NOW-Rich-Presence](https://github.com/KarmaDevz/GeForce-NOW-Rich-Presence) — Rich Presence GeForce NOW for Discord. Automatically show your games as real presence on Discord. Detect games on Discord using GeForce NOW: Perfect for Discord Quest, Gamers and Streamers
 
 ## Twitch & livestream tools
 
@@ -590,6 +591,7 @@ In the initial collection, the only project without an available README was [Sle
 - [barry-ran/QtScrcpy](https://github.com/barry-ran/QtScrcpy) — Android real-time display control software
 - [LizardByte/Sunshine](https://github.com/LizardByte/Sunshine) — Self-hosted game stream host for Moonlight.
 - [SunshineStream/Sunshine](https://github.com/SunshineStream/Sunshine) — Self-hosted game stream host for Moonlight.
+- [PierreBeucher/cloudypad](https://github.com/PierreBeucher/cloudypad) — Free, Open Source alternative to GeForce Now, Blacknut and similar Cloud Gaming platforms. Deploy your own gaming gear in the Cloud ! 🎮 ⛅
 
 ## Self-hosting, feeds & infrastructure
 
