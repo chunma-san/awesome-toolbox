@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-24",
-  "total": 766,
-  "readmes": 755,
+  "total": 767,
+  "readmes": 756,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -18044,6 +18044,27 @@
       "readmeUrl": "https://github.com/PierreBeucher/cloudypad#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: remote desktop.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 767,
+      "name": "ZoltePudeleczko/GeForce-NOW-AntiAFK",
+      "url": "https://github.com/ZoltePudeleczko/GeForce-NOW-AntiAFK",
+      "category": "Other software & utilities",
+      "summary": "Tiny little autohotkey program which should stop GeForce NOW's afk system.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [],
+      "language": "AutoHotkey",
+      "archived": false,
+      "fork": false,
+      "pushed": "2025-05-01T15:33:28Z",
+      "stars": 20,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/ZoltePudeleczko/GeForce-NOW-AntiAFK#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
