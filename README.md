@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 763 projects organized into 71 categories.
+- 764 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-21. 752 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-24. 753 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (3)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (150)
+- [Other software & utilities](#other-software--utilities) (151)
 
 ## Anime, streaming & tracking
 
@@ -1009,6 +1009,7 @@ In the initial collection, the only project without an available README was [Sle
 - [the-shop/mitnc](https://github.com/the-shop/mitnc) — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 - [openai/codex-action](https://github.com/openai/codex-action) — A project related to other software & utilities; see its official documentation for details.
 - [kenn-io/agentsview](https://github.com/kenn-io/agentsview) — Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents.
+- [reiserFSs/InfiniteLoop](https://github.com/reiserFSs/InfiniteLoop) — AscNet Evolved. Support for PGR 7.0 Steam Version, Android, Kuro Launcher & MacOS. GLO / TW / CN / JP / KR
 
 <!-- CATALOG:END -->
 

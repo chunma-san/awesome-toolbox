@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-21",
-  "total": 763,
-  "readmes": 752,
+  "snapshot": "2026-12-24",
+  "total": 764,
+  "readmes": 753,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -17972,6 +17972,32 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "availability": "available"
+    },
+    {
+      "number": 764,
+      "name": "reiserFSs/InfiniteLoop",
+      "url": "https://github.com/reiserFSs/InfiniteLoop",
+      "category": "Other software & utilities",
+      "summary": "AscNet Evolved. Support for PGR 7.0 Steam Version, Android, Kuro Launcher & MacOS. GLO / TW / CN / JP / KR",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Android"
+      ],
+      "language": "HTML",
+      "archived": false,
+      "fork": true,
+      "pushed": "2026-12-23T23:20:51Z",
+      "stars": 132,
+      "license": "Not specified",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/reiserFSs/InfiniteLoop#readme",
+      "notes": [
+        "Overlapping signals; stored in general utilities without inventing a specific classification.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
     }
   ],
   "availabilityChecked": "2026-12-24"
