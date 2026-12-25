@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-25",
-  "total": 769,
-  "readmes": 758,
+  "total": 770,
+  "readmes": 759,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -18117,6 +18117,27 @@
       "readmeUrl": "https://github.com/o2sh/onefetch#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 770,
+      "name": "BreadJS/elnino",
+      "url": "https://github.com/BreadJS/elnino",
+      "category": "PlayStation & emulation",
+      "summary": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [],
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-25T15:50:23Z",
+      "stars": 1067,
+      "license": "GPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/BreadJS/elnino#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: ps5.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
