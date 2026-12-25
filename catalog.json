@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-25",
-  "total": 768,
-  "readmes": 757,
+  "total": 769,
+  "readmes": 758,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -18092,6 +18092,31 @@
       "readmeUrl": "https://github.com/juju35/ha-internet-box-card#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: home assistant.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 769,
+      "name": "o2sh/onefetch",
+      "url": "https://github.com/o2sh/onefetch",
+      "category": "Other software & utilities",
+      "summary": "Command-line Git information tool",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "language": "Rust",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-22T13:32:42Z",
+      "stars": 12126,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/o2sh/onefetch#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
