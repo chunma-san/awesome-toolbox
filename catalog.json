@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-24",
-  "total": 767,
-  "readmes": 756,
+  "snapshot": "2026-12-25",
+  "total": 768,
+  "readmes": 757,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -18071,6 +18071,29 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "availability": "available"
+    },
+    {
+      "number": 768,
+      "name": "juju35/ha-internet-box-card",
+      "url": "https://github.com/juju35/ha-internet-box-card",
+      "category": "Home automation & IoT",
+      "summary": "Lovelace cards for Home Assistant to monitor your internet box: Freebox, Livebox, SFR Box, Bbox, FRITZ!Box, Vodafone Station, Swisscom, Sagemcom, Huawei LTE, ZTE, Starlink — rates, connection, Wi-Fi, calls, devices, speed tests (Speedtest, LibreSpeed, Fast.com)",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Docker"
+      ],
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-24T23:21:33Z",
+      "stars": 27,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/juju35/ha-internet-box-card#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: home assistant.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
     }
   ],
   "availabilityChecked": "2026-12-25"

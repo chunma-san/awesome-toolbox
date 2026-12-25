@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 767 projects organized into 71 categories.
+- 768 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-24. 756 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-25. 757 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -75,7 +75,7 @@ In the initial collection, the only project without an available README was [Sle
 - [VPN, proxies & tunnels](#vpn-proxies--tunnels) (1)
 - [Containers & orchestration](#containers--orchestration) (2)
 - [Server dashboards & monitoring](#server-dashboards--monitoring) (1)
-- [Home automation & IoT](#home-automation--iot) (2)
+- [Home automation & IoT](#home-automation--iot) (3)
 - [APIs, SDKs & integrations](#apis-sdks--integrations) (2)
 - [CLI, terminal & shell tools](#cli-terminal--shell-tools) (2)
 - [AI assistants & coding tools](#ai-assistants--coding-tools) (5)
@@ -788,6 +788,7 @@ In the initial collection, the only project without an available README was [Sle
 
 - [home-assistant/core](https://github.com/home-assistant/core) — :house_with_garden: Open source home automation that puts local control and privacy first.
 - [XAV59213/freebox_homexa](https://github.com/XAV59213/freebox_homexa) — Freebox Homexa - L'intégration ultime des services Free
+- [juju35/ha-internet-box-card](https://github.com/juju35/ha-internet-box-card) — Lovelace cards for Home Assistant to monitor your internet box: Freebox, Livebox, SFR Box, Bbox, FRITZ!Box, Vodafone Station, Swisscom, Sagemcom, Huawei LTE, ZTE, Starlink — rates, connection, Wi-Fi, calls, devices, speed tests (Speedtest, LibreSpeed, Fast.com)
 
 ## APIs, SDKs & integrations
 
