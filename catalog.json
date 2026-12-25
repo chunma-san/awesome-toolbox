@@ -17997,7 +17997,8 @@
       "notes": [
         "Overlapping signals; stored in general utilities without inventing a specific classification.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 765,
@@ -18022,7 +18023,8 @@
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: discord.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 766,
@@ -18045,7 +18047,8 @@
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: remote desktop.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 767,
@@ -18066,8 +18069,9 @@
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     }
   ],
-  "availabilityChecked": "2026-12-24"
+  "availabilityChecked": "2026-12-25"
 }
