@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 770 projects organized into 71 categories.
+- 772 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-25. 759 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-26. 761 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -38,7 +38,7 @@ In the initial collection, the only project without an available README was [Sle
 
 ## Contents
 
-- [Anime, streaming & tracking](#anime-streaming--tracking) (20)
+- [Anime, streaming & tracking](#anime-streaming--tracking) (21)
 - [Manga, novels & reading](#manga-novels--reading) (17)
 - [Music, podcasts & media players](#music-podcasts--media-players) (32)
 - [Video downloads & media capture](#video-downloads--media-capture) (11)
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (3)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (153)
+- [Other software & utilities](#other-software--utilities) (154)
 
 ## Anime, streaming & tracking
 
@@ -113,6 +113,7 @@ In the initial collection, the only project without an available README was [Sle
 - [EpinelPS/EpinelPS](https://github.com/EpinelPS/EpinelPS) — A private server for some anime game
 - [propanisen/Grasscutter](https://github.com/propanisen/Grasscutter) — Grasscutter 7.3.0: private server for the anime game with the emergency food, focused on playing the story
 - [Forlorn01/PrivateDock](https://github.com/Forlorn01/PrivateDock) — A server software reimplementation for a certain anime-ship game.
+- [TwintailTeam/TwintailLauncher](https://github.com/TwintailTeam/TwintailLauncher) — A multi-platform launcher for your anime games.
 
 ## Manga, novels & reading
 
@@ -1016,6 +1017,7 @@ In the initial collection, the only project without an available README was [Sle
 - [reiserFSs/InfiniteLoop](https://github.com/reiserFSs/InfiniteLoop) — AscNet Evolved. Support for PGR 7.0 Steam Version, Android, Kuro Launcher & MacOS. GLO / TW / CN / JP / KR
 - [ZoltePudeleczko/GeForce-NOW-AntiAFK](https://github.com/ZoltePudeleczko/GeForce-NOW-AntiAFK) — Tiny little autohotkey program which should stop GeForce NOW's afk system.
 - [o2sh/onefetch](https://github.com/o2sh/onefetch) — Command-line Git information tool
+- [wacmkxiaoyi/pgr-gm-tool](https://github.com/wacmkxiaoyi/pgr-gm-tool) — A GM tool of AscNet (https://github.com/reiserFSs/InfiniteLoop) server
 
 <!-- CATALOG:END -->
 
