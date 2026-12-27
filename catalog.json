@@ -18167,7 +18167,8 @@
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: anime.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 772,
@@ -18192,8 +18193,9 @@
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     }
   ],
-  "availabilityChecked": "2026-12-26"
+  "availabilityChecked": "2026-12-27"
 }
