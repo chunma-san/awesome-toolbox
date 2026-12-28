@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-26",
-  "total": 772,
-  "readmes": 761,
+  "snapshot": "2026-12-28",
+  "total": 773,
+  "readmes": 762,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -18195,6 +18195,30 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "availability": "available"
+    },
+    {
+      "number": 773,
+      "name": "mumble-voip/mumble-docker",
+      "url": "https://github.com/mumble-voip/mumble-docker",
+      "category": "Other software & utilities",
+      "summary": "The official Mumble Docker image",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Linux",
+        "Docker"
+      ],
+      "language": "Shell",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-11T07:18:07Z",
+      "stars": 394,
+      "license": "BSD-3-Clause",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/mumble-voip/mumble-docker#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
     }
   ],
   "availabilityChecked": "2026-12-28"

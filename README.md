@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 772 projects organized into 71 categories.
+- 773 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-26. 761 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-28. 762 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (3)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (154)
+- [Other software & utilities](#other-software--utilities) (155)
 
 ## Anime, streaming & tracking
 
@@ -1018,6 +1018,7 @@ In the initial collection, the only project without an available README was [Sle
 - [ZoltePudeleczko/GeForce-NOW-AntiAFK](https://github.com/ZoltePudeleczko/GeForce-NOW-AntiAFK) — Tiny little autohotkey program which should stop GeForce NOW's afk system.
 - [o2sh/onefetch](https://github.com/o2sh/onefetch) — Command-line Git information tool
 - [wacmkxiaoyi/pgr-gm-tool](https://github.com/wacmkxiaoyi/pgr-gm-tool) — A GM tool of AscNet (https://github.com/reiserFSs/InfiniteLoop) server
+- [mumble-voip/mumble-docker](https://github.com/mumble-voip/mumble-docker) — The official Mumble Docker image
 
 <!-- CATALOG:END -->
 
