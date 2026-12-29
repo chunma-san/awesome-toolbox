@@ -18218,8 +18218,9 @@
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     }
   ],
-  "availabilityChecked": "2026-12-28"
+  "availabilityChecked": "2026-12-29"
 }
