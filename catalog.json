@@ -9823,7 +9823,7 @@
         "Automatically categorized from documentation and metadata; matched: magisk, revanced.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
-      "availability": "available"
+      "availability": "unavailable"
     },
     {
       "number": 438,
@@ -18222,5 +18222,5 @@
       "availability": "available"
     }
   ],
-  "availabilityChecked": "2026-12-29"
+  "availabilityChecked": "2026-12-30"
 }
