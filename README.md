@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 773 projects organized into 71 categories.
+- 774 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-28. 762 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-30. 763 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -44,7 +44,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Video downloads & media capture](#video-downloads--media-capture) (11)
 - [Discord & TeamSpeak](#discord--teamspeak) (45)
 - [Twitch & livestream tools](#twitch--livestream-tools) (11)
-- [Steam, game libraries & achievements](#steam-game-libraries--achievements) (26)
+- [Steam, game libraries & achievements](#steam-game-libraries--achievements) (27)
 - [PlayStation & emulation](#playstation--emulation) (45)
 - [AION 2 & Where Winds Meet](#aion-2--where-winds-meet) (10)
 - [Game mods & automation](#game-mods--automation) (28)
@@ -274,6 +274,7 @@ In the initial collection, the only project without an available README was [Sle
 - [sassiestrhihno/boxshelf-beta](https://github.com/sassiestrhihno/boxshelf-beta) — Boxshelf public beta for Windows, Android (AYN Thor) and Linux / Steam Deck: a TV-style 3D box-art shelf for your emulators, Steam games and media apps.
 - [gunCannoli/steam-cartridges](https://github.com/gunCannoli/steam-cartridges) — Millennium plugin: Steam's own app page, Game Info, artwork and achievements for non-Steam games (beta)
 - [Neoexm/Shittim-Server](https://github.com/Neoexm/Shittim-Server) — Blue Archive Private Server For Steam
+- [noitavo/WorkshopDL](https://github.com/noitavo/WorkshopDL) — WorkshopDL++ The Ultimate Steam Workshop downloader
 
 ## PlayStation & emulation
 

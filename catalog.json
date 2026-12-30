@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-28",
-  "total": 773,
-  "readmes": 762,
+  "snapshot": "2026-12-30",
+  "total": 774,
+  "readmes": 763,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -18220,6 +18220,29 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "availability": "available"
+    },
+    {
+      "number": 774,
+      "name": "noitavo/WorkshopDL",
+      "url": "https://github.com/noitavo/WorkshopDL",
+      "category": "Steam, game libraries & achievements",
+      "summary": "WorkshopDL++ The Ultimate Steam Workshop downloader",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows"
+      ],
+      "language": "C++",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-04T11:37:48Z",
+      "stars": 60,
+      "license": "NOASSERTION",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/noitavo/WorkshopDL#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: steam.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
     }
   ],
   "availabilityChecked": "2026-12-30"
