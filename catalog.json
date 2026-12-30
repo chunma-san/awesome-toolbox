@@ -1,7 +1,7 @@
 {
   "snapshot": "2026-12-30",
-  "total": 774,
-  "readmes": 763,
+  "total": 775,
+  "readmes": 764,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -18241,6 +18241,31 @@
       "readmeUrl": "https://github.com/noitavo/WorkshopDL#readme",
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: steam.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 775,
+      "name": "Zaineedyou/ClaudiaRPC-Rust",
+      "url": "https://github.com/Zaineedyou/ClaudiaRPC-Rust",
+      "category": "Other software & utilities",
+      "summary": "ClaudiaRPC Rust Version",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Linux",
+        "Docker",
+        "Self-hosted"
+      ],
+      "language": "Rust",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-06-27T18:58:36Z",
+      "stars": 2,
+      "license": "Not specified",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/Zaineedyou/ClaudiaRPC-Rust#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
