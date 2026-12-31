@@ -18242,7 +18242,8 @@
       "notes": [
         "Automatically categorized from public metadata and documentation; matched: steam.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 775,
@@ -18267,8 +18268,9 @@
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     }
   ],
-  "availabilityChecked": "2026-12-30"
+  "availabilityChecked": "2026-12-31"
 }
