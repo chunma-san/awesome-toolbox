@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 775 projects organized into 71 categories.
+- 776 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2026-12-30. 764 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2026-12-31. 765 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (3)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (156)
+- [Other software & utilities](#other-software--utilities) (157)
 
 ## Anime, streaming & tracking
 
@@ -1021,6 +1021,7 @@ In the initial collection, the only project without an available README was [Sle
 - [wacmkxiaoyi/pgr-gm-tool](https://github.com/wacmkxiaoyi/pgr-gm-tool) — A GM tool of AscNet (https://github.com/reiserFSs/InfiniteLoop) server
 - [mumble-voip/mumble-docker](https://github.com/mumble-voip/mumble-docker) — The official Mumble Docker image
 - [Zaineedyou/ClaudiaRPC-Rust](https://github.com/Zaineedyou/ClaudiaRPC-Rust) — ClaudiaRPC Rust Version
+- [imputnet/helium](https://github.com/imputnet/helium) — Private, fast, and honest web browser
 
 <!-- CATALOG:END -->
 
