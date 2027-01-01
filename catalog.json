@@ -18294,8 +18294,9 @@
       "notes": [
         "Overlapping signals; stored in general utilities without inventing a specific classification.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     }
   ],
-  "availabilityChecked": "2026-12-31"
+  "availabilityChecked": "2027-01-01"
 }
