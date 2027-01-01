@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 777 projects organized into 71 categories.
+- 778 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2027-01-01. 766 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2027-01-01. 767 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -89,7 +89,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Game servers & multiplayer tools](#game-servers--multiplayer-tools) (3)
 - [Device firmware & embedded systems](#device-firmware--embedded-systems) (1)
 - [Security research & testing](#security-research--testing) (5)
-- [Other software & utilities](#other-software--utilities) (158)
+- [Other software & utilities](#other-software--utilities) (159)
 
 ## Anime, streaming & tracking
 
@@ -1023,6 +1023,7 @@ In the initial collection, the only project without an available README was [Sle
 - [Zaineedyou/ClaudiaRPC-Rust](https://github.com/Zaineedyou/ClaudiaRPC-Rust) — ClaudiaRPC Rust Version
 - [imputnet/helium](https://github.com/imputnet/helium) — Private, fast, and honest web browser
 - [megumiss/EpinelPSLauncher](https://github.com/megumiss/EpinelPSLauncher) — A project related to other software & utilities; see its official documentation for details.
+- [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) — UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
 
 <!-- CATALOG:END -->
 

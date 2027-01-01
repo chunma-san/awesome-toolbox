@@ -1,7 +1,7 @@
 {
   "snapshot": "2027-01-01",
-  "total": 777,
-  "readmes": 766,
+  "total": 778,
+  "readmes": 767,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -18316,6 +18316,30 @@
       "license": "AGPL-3.0",
       "readmeStatus": "retrieved",
       "readmeUrl": "https://github.com/megumiss/EpinelPSLauncher#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 778,
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "category": "Other software & utilities",
+      "summary": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "language": "Rust",
+      "archived": false,
+      "fork": false,
+      "pushed": "2027-01-01T20:25:42Z",
+      "stars": 9479,
+      "license": "GPL-2.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
