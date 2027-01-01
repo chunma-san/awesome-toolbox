@@ -1,7 +1,7 @@
 {
   "snapshot": "2027-01-01",
-  "total": 778,
-  "readmes": 767,
+  "total": 779,
+  "readmes": 768,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -18340,6 +18340,27 @@
       "license": "GPL-2.0",
       "readmeStatus": "retrieved",
       "readmeUrl": "https://github.com/physicsdolphin/nv-uefi-unlocker#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 779,
+      "name": "poteto/brainmaxxing",
+      "url": "https://github.com/poteto/brainmaxxing",
+      "category": "Other software & utilities",
+      "summary": "stupid simple persistent memory and skill improvement",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [],
+      "language": "Python",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-02-27T19:47:29Z",
+      "stars": 3756,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/poteto/brainmaxxing#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
