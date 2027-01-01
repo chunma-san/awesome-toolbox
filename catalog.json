@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-31",
-  "total": 776,
-  "readmes": 765,
+  "snapshot": "2027-01-01",
+  "total": 777,
+  "readmes": 766,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -18296,6 +18296,30 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "availability": "available"
+    },
+    {
+      "number": 777,
+      "name": "megumiss/EpinelPSLauncher",
+      "url": "https://github.com/megumiss/EpinelPSLauncher",
+      "category": "Other software & utilities",
+      "summary": "A project related to other software & utilities; see its official documentation for details.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "language": "C#",
+      "archived": false,
+      "fork": true,
+      "pushed": "2027-01-01T09:27:08Z",
+      "stars": 1,
+      "license": "AGPL-3.0",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/megumiss/EpinelPSLauncher#readme",
+      "notes": [
+        "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
     }
   ],
   "availabilityChecked": "2027-01-01"
