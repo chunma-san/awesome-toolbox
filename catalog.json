@@ -1,7 +1,7 @@
 {
-  "snapshot": "2027-01-01",
-  "total": 779,
-  "readmes": 768,
+  "snapshot": "2027-01-02",
+  "total": 780,
+  "readmes": 769,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -18363,6 +18363,34 @@
       "readmeUrl": "https://github.com/poteto/brainmaxxing#readme",
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
+    },
+    {
+      "number": 780,
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "category": "Other software & utilities",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS",
+        "Android",
+        "Docker",
+        "Self-hosted"
+      ],
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false,
+      "pushed": "2027-01-01T14:37:42Z",
+      "stars": 333141,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/affaan-m/ECC#readme",
+      "notes": [
+        "Overlapping signals; stored in general utilities without inventing a specific classification.",
         "Descriptive import only; no software was installed, executed or security-audited."
       ]
     }
