@@ -1,7 +1,7 @@
 {
   "snapshot": "2027-01-02",
-  "total": 780,
-  "readmes": 769,
+  "total": 781,
+  "readmes": 770,
   "categories": [
     "Anime, streaming & tracking",
     "Manga, novels & reading",
@@ -18397,6 +18397,31 @@
         "Descriptive import only; no software was installed, executed or security-audited."
       ],
       "availability": "available"
+    },
+    {
+      "number": 781,
+      "name": "DDDuoDuo/EndfieldHUD",
+      "url": "https://github.com/DDDuoDuo/EndfieldHUD",
+      "category": "Music, podcasts & media players",
+      "summary": "A little bit of Arknights: Endfield on your computer. Open a layered, animated HUD from the menu bar for notes, files, music, game stats, and everyday tools.",
+      "purpose": "Read the official project documentation to check its features and requirements.",
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "language": "C++",
+      "archived": false,
+      "fork": false,
+      "pushed": "2026-12-25T13:12:40Z",
+      "stars": 649,
+      "license": "MIT",
+      "readmeStatus": "retrieved",
+      "readmeUrl": "https://github.com/DDDuoDuo/EndfieldHUD#readme",
+      "notes": [
+        "Automatically categorized from public metadata and documentation; matched: music.",
+        "Descriptive import only; no software was installed, executed or security-audited."
+      ]
     }
   ],
   "availabilityChecked": "2027-01-02"

@@ -16,7 +16,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 
 ## Features
 
-- 780 projects organized into 71 categories.
+- 781 projects organized into 71 categories.
 - Search descriptions, platforms and languages; filter archived projects and forks.
 - Sort by name, last push date or GitHub star count.
 - Automatically include owned public projects and filter them with **My public projects**.
@@ -27,7 +27,7 @@ A categorized collection of apps, self-hosted services, developer tools and gami
 ## About this collection
 
 <!-- STATS:START -->
-Catalog updated: 2027-01-02. 769 entries have available README documentation. Metadata can become outdated.
+Catalog updated: 2027-01-02. 770 entries have available README documentation. Metadata can become outdated.
 <!-- STATS:END -->
 
 Inclusion is informational and does not mean endorsement, security review or a successful runtime test.
@@ -40,7 +40,7 @@ In the initial collection, the only project without an available README was [Sle
 
 - [Anime, streaming & tracking](#anime-streaming--tracking) (21)
 - [Manga, novels & reading](#manga-novels--reading) (17)
-- [Music, podcasts & media players](#music-podcasts--media-players) (32)
+- [Music, podcasts & media players](#music-podcasts--media-players) (33)
 - [Video downloads & media capture](#video-downloads--media-capture) (11)
 - [Discord & TeamSpeak](#discord--teamspeak) (45)
 - [Twitch & livestream tools](#twitch--livestream-tools) (11)
@@ -169,6 +169,7 @@ In the initial collection, the only project without an available README was [Sle
 - [rukamori/ArchiveTune](https://github.com/rukamori/ArchiveTune) — 🌸 The Cutest Music Player With Support Local File and Youtube Music for Android!
 - [ungive/discord-music-presence](https://github.com/ungive/discord-music-presence) — The Discord music status that works with any media player
 - [torrentplayer/torrentplayer](https://github.com/torrentplayer/torrentplayer) — Stream any torrent, video or audio, and skip to any moment in about a second. Free, open-source desktop app for Windows, macOS and Linux. No servers, no accounts, no telemetry.
+- [DDDuoDuo/EndfieldHUD](https://github.com/DDDuoDuo/EndfieldHUD) — A little bit of Arknights: Endfield on your computer. Open a layered, animated HUD from the menu bar for notes, files, music, game stats, and everyday tools.
 
 ## Video downloads & media capture
 
