@@ -18319,7 +18319,8 @@
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 778,
@@ -18343,7 +18344,8 @@
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 779,
@@ -18364,7 +18366,8 @@
       "notes": [
         "No specific category had enough evidence; stored in general utilities.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     },
     {
       "number": 780,
@@ -18392,8 +18395,9 @@
       "notes": [
         "Overlapping signals; stored in general utilities without inventing a specific classification.",
         "Descriptive import only; no software was installed, executed or security-audited."
-      ]
+      ],
+      "availability": "available"
     }
   ],
-  "availabilityChecked": "2027-01-01"
+  "availabilityChecked": "2027-01-02"
 }
